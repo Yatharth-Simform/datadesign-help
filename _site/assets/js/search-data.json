@@ -1,0 +1,1790 @@
+{"0": {
+    "doc": "Add an alert to an Indicator",
+    "title": "Add an alert to an Indicator",
+    "content": ". With Alert Me, you can define alerts to track progress on specific indicators. You can create more than one alert for a single metric and share it with other users of the application. | To set up an alert, navigate the dashboard and click the Gear on your chosen indicator, then choose Alert Me. | Click the Disclosure Drop-down Arrow and you’ll see a list of parameters you wish to connect. Enter the required information indicated by a red asterisk to the left of the field label. | Once you’re done, click Next. | Compose a notification message, then click Next. | You can share the alert with other users. Input their email addresses in the blank field. | Click Done. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/add-alert-indicator/",
+    "relUrl": "/docs/extending-productivity/add-alert-indicator/"
+  },"1": {
+    "doc": "Add/Delete students",
+    "title": "Add/delete students",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/add-delete-students/#adddelete-students",
+    "relUrl": "/docs/student-tracker/add-delete-students/#adddelete-students"
+  },"2": {
+    "doc": "Add/Delete students",
+    "title": "Add/delete students",
+    "content": "In this video, we are going to show you how you can add/delete students manually. | On your Student tracker, click the ‘+’ sign | A window will pop out with the list of students | Tick all the students you want to add | Then hit OK | Select all students you want to delete | Then click on the ‘x’ sign | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/add-delete-students/#adddelete-students-1",
+    "relUrl": "/docs/student-tracker/add-delete-students/#adddelete-students-1"
+  },"3": {
+    "doc": "Add/Delete students",
+    "title": "Add/Delete students",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/add-delete-students/",
+    "relUrl": "/docs/student-tracker/add-delete-students/"
+  },"4": {
+    "doc": "Add and edit dashboard",
+    "title": "Add and edit dashboard",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/add-edit-dashboard/",
+    "relUrl": "/docs/video%20tutorials/add-edit-dashboard/"
+  },"5": {
+    "doc": "Add and edit dashboard",
+    "title": "Add and edit dashboard",
+    "content": "In this video, we are going to show how to create a blank dashboard from scratch. ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/add-edit-dashboard/",
+    "relUrl": "/docs/video%20tutorials/add-edit-dashboard/"
+  },"6": {
+    "doc": "Add and edit section",
+    "title": "Add and edit section",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/add-edit-section/",
+    "relUrl": "/docs/video%20tutorials/add-edit-section/"
+  },"7": {
+    "doc": "Add and edit section",
+    "title": "Add and edit section",
+    "content": "In this video, we’ll cover sections, which let you organize your KPIs. ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/add-edit-section/",
+    "relUrl": "/docs/video%20tutorials/add-edit-section/"
+  },"8": {
+    "doc": "Add and edit users",
+    "title": "Add and edit users",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/add-edit-users/",
+    "relUrl": "/docs/video%20tutorials/add-edit-users/"
+  },"9": {
+    "doc": "Add and edit users",
+    "title": "Add and edit users",
+    "content": "Whenever a user wants to use the dashboard, you’ll need to add that person or multiple person to your system as a new user. This video will walk you through the process. ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/add-edit-users/",
+    "relUrl": "/docs/video%20tutorials/add-edit-users/"
+  },"10": {
+    "doc": "Add KPI",
+    "title": "Add KPI",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/add-kpi/",
+    "relUrl": "/docs/video%20tutorials/add-kpi/"
+  },"11": {
+    "doc": "Add KPI",
+    "title": "Add KPI",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/add-kpi/",
+    "relUrl": "/docs/video%20tutorials/add-kpi/"
+  },"12": {
+    "doc": "Add students to the existing cohort group",
+    "title": "Add students to the existing cohort group",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/add-students-to-the-existing-cohort-group/",
+    "relUrl": "/docs/student-tracker/add-students-to-the-existing-cohort-group/"
+  },"13": {
+    "doc": "Add students to the existing cohort group",
+    "title": "Add students to the existing cohort group",
+    "content": "In this video, we are going to show you how to add students to your existing cohort group. | Click on the Filter at the top right corner | Click the ‘+’ sign | From the dropdown select, ‘My Groups’ then click ‘Add’ | Click on the ‘My Groups’, and from the dropdown select the file name you just created | And hit Apply | Then click Go | Click ‘Add’ then select the students from the list | Put a checkmark on the desired student | Then hit ‘Ok’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/add-students-to-the-existing-cohort-group/",
+    "relUrl": "/docs/student-tracker/add-students-to-the-existing-cohort-group/"
+  },"14": {
+    "doc": "Articles",
+    "title": "Articles",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article/",
+    "relUrl": "/docs/resources/article/"
+  },"15": {
+    "doc": "Why do I need to clear my browser cache?",
+    "title": "Why do I need to clear my browser cache?",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article1/",
+    "relUrl": "/docs/resources/article1/"
+  },"16": {
+    "doc": "Why do I need to clear my browser cache?",
+    "title": "What is Cache?",
+    "content": "When you visit the Data Design dashboard, your browser stores the files (web pages, text, images and other media) used to run the web application on your hard drive or phone storage. This is a positive thing, as it helps speed up your web browsing experience by eliminating the need to download the same static resources over and over as you browse around a web page. Cached data in the browser sounds great, so why do you ever have to clear it? . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article1/#what-is-cache",
+    "relUrl": "/docs/resources/article1/#what-is-cache"
+  },"17": {
+    "doc": "Why do I need to clear my browser cache?",
+    "title": "Why Do You Have to Clear Cache?",
+    "content": "You certainly don’t have to, not as a regular part of computer or smartphone maintenance, anyway. However, a few good reasons to clear cache come to mind. | There are changes in the dashboard but you’re unable to see that changes because your browser is still serving up the cached version of that resource. | Clearing your cache forces your browser to retrieve the newest copy available from the website, something that should happen automatically but sometimes does not. | You might also want to clear the cache if you’re experiencing issues like “404 errors” or “502 errors” (among others), sometimes indications that your browser’s cache is corrupted. | . For those reasons, a good first step whenever you encounter an issue [on the dashboard] is to clear your browser cache. It won’t always fix the issue – but it is an important first diagnostic step to rule out before you assume that a more complicated issue is causing problems. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article1/#why-do-you-have-to-clear-cache",
+    "relUrl": "/docs/resources/article1/#why-do-you-have-to-clear-cache"
+  },"18": {
+    "doc": "Why do I need to clear my browser cache?",
+    "title": "How to Clear Cache?",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article1/#how-to-clear-cache",
+    "relUrl": "/docs/resources/article1/#how-to-clear-cache"
+  },"19": {
+    "doc": "Why do I need to clear my browser cache?",
+    "title": "In Chrome",
+    "content": ". | On your computer, open Chrome. | At the top right, click More. | Click More tools and then Clear browsing data. | At the top, choose a time range. To delete everything, select All time. | Next to “Cookies and other site data” and “Cached images and files,” check the boxes. | Click Clear data. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article1/#in-chrome",
+    "relUrl": "/docs/resources/article1/#in-chrome"
+  },"20": {
+    "doc": "Why do I need to clear my browser cache?",
+    "title": "In Mozilla Firefox",
+    "content": ". | Click the menu button and select Preferences. | Select the Privacy &amp; Security panel. | In the Cookies and Site Data section, click Clear Data. | Remove the check mark in front of Cookies and Site Data. | With Cached Web Content check marked, click the Clear button. | Close the about:prefences page. Any changes you’ve made will automatically be saved. Tip: Here’s another way to clear the Firefox cache: Click the Library button, click History and click Clear Recent History…. Next to Time range to clear, choose Everything from the drop-down menu, select Cache in the items list, make sure other items you want to keep are not selected and then click the OK button. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article1/#in-mozilla-firefox",
+    "relUrl": "/docs/resources/article1/#in-mozilla-firefox"
+  },"21": {
+    "doc": "Why do I need to clear my browser cache?",
+    "title": "In Microsoft Edge",
+    "content": "To clear cache and cookies when using Microsoft Edge, follow the steps detailed below: . | Click on the ... menu button situated in the upper right corner. | Click on Settings. | Under Clear browsing data, click on Choose what to clear. | Check the boxes next to Cookies and saved website data and Cached data and files. | Click on Clear. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article1/#in-microsoft-edge",
+    "relUrl": "/docs/resources/article1/#in-microsoft-edge"
+  },"22": {
+    "doc": "Why do I need to clear my browser cache?",
+    "title": "In Safari on Mac",
+    "content": ". | In the Safari app on your Mac, choose History &gt; Clear History, then click the pop-up menu. | Choose how far back you want your browsing history cleared. | . When troubleshooting issues with the dashboard, after clearing your browser’s cache and cookies, exit your browser completely before attempting to access the dashboard again. In Windows, close all your browser windows; in Mac OS X, quit (Command-q) your browser. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article1/#in-safari-on-mac",
+    "relUrl": "/docs/resources/article1/#in-safari-on-mac"
+  },"23": {
+    "doc": "Credit by Teacher special drill down",
+    "title": "Credit by Teacher special drill down",
+    "content": "On your dashboard, you can drill into the metrics displayed in credit-related KPIs for more specific information on the records behind the data. It has a toggle switch that lets you change between student list and credit teacher list. Examples are Credits in Progress, Overall Credit Completion, and Core Credit Completion. When the Credit by Teacher toggle switch is turned on, it lets you see a table with teacher ID, first name, last name, % of students with &gt;1 credit, 0, &gt;4 (all overall) and % of students with core&gt;1, 0, and &gt;2. This allows you to quickly switch between Student list and Credit by Teacher in one click, thus, saves valuable time and effort. | In your dashboard, navigate to Instructions section &gt; Overall Credit Completion KPI. | Click the KPI name. | Double click the graph to drill down. | Click Credit by Teacher to toggle. | The total number of teachers is displayed below the table (left portion). | To narrow down the results, use the Filter Columns and Search. | To sort the data on the table, click the column headers. | The pagination at the bottom right improves navigation, making clear for the users where they are, where they’ve already been and where they can go next. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article2/",
+    "relUrl": "/docs/resources/article2/"
+  },"24": {
+    "doc": "RIT Growth and Courses List special drill down",
+    "title": "RIT Growth and Courses List special drill down",
+    "content": "When you drill-down to the NWEA performance indicators (Math and ELA), a toggle for “course history” list has been added. This enables you to swap views between “course history” list and credits earned. It gives you the ability to analyse the data in three layers, namely: 1) were the students assessed upon enrollment?; 2) were they retested?; and 3) what courses did they take between assessments? . | In your dashboard, navigate to Instructions section &gt; NWEA Performance–Math or ELA KPI. | Click the KPI name. | Double click the graph to drill down. | Click RIT Growth and Courses List to toggle. | The total number of students is displayed below the table (left portion). | To narrow down the results, use the Students Filter, Filter Columns and Search. | To sort the data on the table, click the column headers. | The pagination at the bottom right improves navigation, making clear for the visitors where they are, where they’ve already been and where they can go next. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article3/",
+    "relUrl": "/docs/resources/article3/"
+  },"25": {
+    "doc": "Success Metrics by Teacher special drill down",
+    "title": "Success Metrics by Teacher special drill down",
+    "content": "On your dashboard, you can drill into the metrics displayed in NWEA Re-Testing: Last 6 Months–Math or Reading KPIs for more specific information on the records behind the data. It has a toggle switch that lets you change between student list and success metrics by teacher. | In your dashboard, navigate to Instructions section &gt; NWEA Re-Testing: Last 6 Months–Math or Reading KPI. | Click the KPI name. | Double click the graph to drill down. | Click Success Metrics by Teacher to toggle. | The total number of teachers is displayed below the table (left portion). | To narrow down the results, use the Filter Columns and Search. | To sort the data on the table, click the column headers. | The pagination at the bottom right improves navigation, making clear for the visitors where they are, where they’ve already been and where they can go next. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article4/",
+    "relUrl": "/docs/resources/article4/"
+  },"26": {
+    "doc": "Average Credits by Learning Period",
+    "title": "Average Credits by Learning Period",
+    "content": "On your dashboard, you can drill into the metrics displayed in Average Credits by Learning Period for more specific information on the records behind the data. It has a switch (three-line-icon) that lets you change between chart and average credits per site. | In your dashboard, navigate to Instructions section &gt; Average Credits by Learning Period KPI. | Click the KPI name and wait for the chart to load. | Click the three-line-icon in the right side of the window and wait for the tables to display. | Click the arrows to expand the tables. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/article5/",
+    "relUrl": "/docs/resources/article5/"
+  },"27": {
+    "doc": "Ask a question or report a problem",
+    "title": "Ask a question or report a problem",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/ask-question/",
+    "relUrl": "/docs/video%20tutorials/ask-question/"
+  },"28": {
+    "doc": "Ask a question or report a problem",
+    "title": "Ask a question or report a problem",
+    "content": "The Get Help in dashboard provides fast, free support for the dashboard application. It is designed to help with issues related to the dashboard and will direct the users for contacting support. ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/ask-question/",
+    "relUrl": "/docs/video%20tutorials/ask-question/"
+  },"29": {
+    "doc": "Change timezone",
+    "title": "Change timezone",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/change-timezone/",
+    "relUrl": "/docs/student-tracker/change-timezone/"
+  },"30": {
+    "doc": "Change timezone",
+    "title": "Change timezone",
+    "content": "In this video, we are going to show you how to change your dashboard timezone. | Click your profile found at the top right corner of your dashboard | A window will pop out | Under ‘user timezone’, select the timezone you are in | Then click on ‘update’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/change-timezone/",
+    "relUrl": "/docs/student-tracker/change-timezone/"
+  },"31": {
+    "doc": "Clear cache and cookies",
+    "title": "Clear cache and cookies",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/clear-cache-and-cookies/",
+    "relUrl": "/docs/student-tracker/clear-cache-and-cookies/"
+  },"32": {
+    "doc": "Clear cache and cookies",
+    "title": "Clear cache and cookies",
+    "content": "In this video, we are going to show you how to clear your browser’s cache and cookies. | Right-click on any page | Then select the ‘Inspect’ option | Right-click on reload button found on the top left of the browser | Then select the ‘Empty Cache and Hard Reload’ option | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/clear-cache-and-cookies/",
+    "relUrl": "/docs/student-tracker/clear-cache-and-cookies/"
+  },"33": {
+    "doc": "Copy and move a KPI",
+    "title": "Copy and move a KPI",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/copy-move-kpi/",
+    "relUrl": "/docs/video%20tutorials/copy-move-kpi/"
+  },"34": {
+    "doc": "Copy and move a KPI",
+    "title": "Copy and move a KPI",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/copy-move-kpi/",
+    "relUrl": "/docs/video%20tutorials/copy-move-kpi/"
+  },"35": {
+    "doc": "Create an Alert (KPI)",
+    "title": "Create an Alert (KPI)",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/create-alert/",
+    "relUrl": "/docs/video%20tutorials/create-alert/"
+  },"36": {
+    "doc": "Create an Alert (KPI)",
+    "title": "Create an Alert (KPI)",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/create-alert/",
+    "relUrl": "/docs/video%20tutorials/create-alert/"
+  },"37": {
+    "doc": "Create Cohort",
+    "title": "Create cohort",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/create-cohort/#create-cohort",
+    "relUrl": "/docs/student-tracker/create-cohort/#create-cohort"
+  },"38": {
+    "doc": "Create Cohort",
+    "title": "Create cohort",
+    "content": "In this video, we are going to show you how to create a cohort group. | Click the admin section (person icon) at the top right corner | Select upload cohort | Click on ‘Add’ | Select the students you want to include in your group then hit ‘OK’ | Then click on Next | Select ’New’ | Type in the filename under ‘Cohort Name’ | Select ‘yes’ under Filter | Select ‘Add new, replace existing and delete missing records’ under Import Type | Then ’Submit’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/create-cohort/#create-cohort-1",
+    "relUrl": "/docs/student-tracker/create-cohort/#create-cohort-1"
+  },"39": {
+    "doc": "Create Cohort",
+    "title": "Create Cohort",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/create-cohort/",
+    "relUrl": "/docs/student-tracker/create-cohort/"
+  },"40": {
+    "doc": "Delete cohort group",
+    "title": "Delete cohort group",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/delete-cohort-group/",
+    "relUrl": "/docs/student-tracker/delete-cohort-group/"
+  },"41": {
+    "doc": "Delete cohort group",
+    "title": "Delete cohort group",
+    "content": "In this video, we are going to show you how to delete your cohort group. | Click on the Filter at the top right corner | Click the ‘+’ sign | From the dropdown select, ‘My Groups’ then click ‘Add’ | Click on the ‘My Groups’, and from the dropdown select the file name you just created | And hit Apply | Then click Go | Put a checkmark on the desired students | Then click ‘Delete’ | Confirm by clicking ‘Ok’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/delete-cohort-group/",
+    "relUrl": "/docs/student-tracker/delete-cohort-group/"
+  },"42": {
+    "doc": "How to delete students from the existing cohort group",
+    "title": "How to delete students from the existing cohort group",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/delete-students-from-the-existing-cohort-group/",
+    "relUrl": "/docs/student-tracker/delete-students-from-the-existing-cohort-group/"
+  },"43": {
+    "doc": "How to delete students from the existing cohort group",
+    "title": "How to delete students from the existing cohort group",
+    "content": "In this video, we are going to show you how to delete students from your existing cohort group. | Click on the Filter at the top right corner | Click the ‘+’ sign | From the dropdown select, ‘My Groups’ then click ‘Add’ | Click on the ‘My Groups’, and from the dropdown select the file name you just created | And hit Apply | Then click Go | Put a checkmark on the desired students | Then click ‘Delete’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/delete-students-from-the-existing-cohort-group/",
+    "relUrl": "/docs/student-tracker/delete-students-from-the-existing-cohort-group/"
+  },"44": {
+    "doc": "Drill down features",
+    "title": "Drill down features",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/drill-down-features/",
+    "relUrl": "/docs/video%20tutorials/drill-down-features/"
+  },"45": {
+    "doc": "Drill down features",
+    "title": "Drill down features",
+    "content": "In this video, we are going to show you how to drill down to any chart. FYI, you can only drill down in the local view and not in the global view, so make sure you switch first to the local view. ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/drill-down-features/",
+    "relUrl": "/docs/video%20tutorials/drill-down-features/"
+  },"46": {
+    "doc": "Edit a KPI (change color, resize chart, delete)",
+    "title": "Edit a KPI (change color, resize chart, delete)",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/edit-kpi/",
+    "relUrl": "/docs/video%20tutorials/edit-kpi/"
+  },"47": {
+    "doc": "Edit a KPI (change color, resize chart, delete)",
+    "title": "Edit a KPI (change color, resize chart, delete)",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/edit-kpi/",
+    "relUrl": "/docs/video%20tutorials/edit-kpi/"
+  },"48": {
+    "doc": "Edit recurring sms/email",
+    "title": "Edit recurring sms/email",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/edit-recurring-sms-email/",
+    "relUrl": "/docs/student-tracker/edit-recurring-sms-email/"
+  },"49": {
+    "doc": "Edit recurring sms/email",
+    "title": "Edit recurring sms/email",
+    "content": "In this video, we are going to show you how to edit, modify and disable your scheduled recurring SMS/email. | On the student tracker, select all students | Then click the admin section (person icon) | Then select View Schedulers | Your email/SMS history will show | On the right side of each message, there are 3 dots | You have the option to edit the schedule, view history, or disable | Select your preference and it will apply automatically | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/edit-recurring-sms-email/",
+    "relUrl": "/docs/student-tracker/edit-recurring-sms-email/"
+  },"50": {
+    "doc": "Edit scheduled report",
+    "title": "Edit scheduled report",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/edit-scheduled-report/",
+    "relUrl": "/docs/video%20tutorials/edit-scheduled-report/"
+  },"51": {
+    "doc": "Edit scheduled report",
+    "title": "Edit scheduled report",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/edit-scheduled-report/",
+    "relUrl": "/docs/video%20tutorials/edit-scheduled-report/"
+  },"52": {
+    "doc": "Export/send a dashboard, KPI, or reports",
+    "title": "Export/send a dashboard, KPI, or reports",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/export-send-kpi/",
+    "relUrl": "/docs/video%20tutorials/export-send-kpi/"
+  },"53": {
+    "doc": "Export/send a dashboard, KPI, or reports",
+    "title": "Export/send a dashboard, KPI, or reports",
+    "content": "Learn how to send via email or export using various formats (Excel, CSV, PowerPoint). ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/export-send-kpi/",
+    "relUrl": "/docs/video%20tutorials/export-send-kpi/"
+  },"54": {
+    "doc": "FAQ",
+    "title": "Dashboard FAQ",
+    "content": "Welcome to the Data+Design Dashboard, Frequently Asked Questions (FAQs)! This section provides answers to a few common questions we receive at the Help Desk. | Are the students automatically taken off the D+D contact list if they are no longer with us? | Can I add alerts to an Indicator? | Can I backdate missed appointment? | Can I delete an Event? | Can I download the reports as a PDF? | Can I edit an Event? | Can we add this course &lt; course name &gt;? | How are contacts counted? | How can I clear the cache and cookies of my browser? | How can I filter or see other teacher’s roster? | How can I record an appointment or missed appointment? | How can I reset my password? | How can I update the incorrect parent’s phone number? | How do I convert a standard user to tech administrator? | How do I zoom in and out of my browser? | How I can provide feedback? | How many dashboards can I have? | I can’t drill down to the student list - what should I do? | I sent the recurring messages, but my student’s parents said they never recieved the message | Some students leave then come back to the program, Do their previous data disappear such as SI, Appointments, Contact notes, Absences, ETC? | What happens when a Student switches Teacher? | What is the best browser to use or access data design? | What user role should I have to use dashboards? | Where do I find numbers, actual numbers for the number of students enrolled in a certain region? | Where would I find the total number of english language learners and long-term english learners? | Why am I getting an error that the server is taking too long when loading dashboard? | Why am I receiving E-mail notification when someone sends me an SMS? | Why are my withdrawn students still showing up on my roster? | Why are SIS and D+D showing the same information? | Why can I not send an SMS message to my student? | Why do I get an error message sometimes when sending SMS messages? Does that mean none of the messages went through? | Why do I still withdrawn students as active in my roster? | Why do my notes show in SMS too? | Why do my students appear twice on my roster? | Why I can not update my student’s phone numbers? | Why is my role say ‘other’ or ‘hqt’, what does that mean? | Why is my student not have a phone number on his profile? | Why is my student not showing on my roster? | . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#dashboard-faq",
+    "relUrl": "/docs/resources/faqs/#dashboard-faq"
+  },"55": {
+    "doc": "FAQ",
+    "title": "Are the students automatically taken off the D+D contact list if they are no longer with us?",
+    "content": "These withdrawn students no longer appear in our system or are removed from our database as we have to reflect every single student that is in the data file that is given to us. Therefore, students who are no longer active in the SIS will not appear in our system. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#are-the-students-automatically-taken-off-the-dd-contact-list-if-they-are-no-longer-with-us",
+    "relUrl": "/docs/resources/faqs/#are-the-students-automatically-taken-off-the-dd-contact-list-if-they-are-no-longer-with-us"
+  },"56": {
+    "doc": "FAQ",
+    "title": "Can I add alerts to an Indicator?",
+    "content": "Yes. Go to Add Alert and follow the instructions. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#can-i-add-alerts-to-an-indicator",
+    "relUrl": "/docs/resources/faqs/#can-i-add-alerts-to-an-indicator"
+  },"57": {
+    "doc": "FAQ",
+    "title": "Can I backdate missed appointment?",
+    "content": "There is no feature to backdate the appointments right now because of the automated notifications that go with missed appointments. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#can-i-backdate-missed-appointment",
+    "relUrl": "/docs/resources/faqs/#can-i-backdate-missed-appointment"
+  },"58": {
+    "doc": "FAQ",
+    "title": "Can I delete an Event?",
+    "content": "Certainly, please refer to the video located under Video Tutorials. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#can-i-delete-an-event",
+    "relUrl": "/docs/resources/faqs/#can-i-delete-an-event"
+  },"59": {
+    "doc": "FAQ",
+    "title": "Can I download the reports as a PDF?",
+    "content": "Yes. You can download reports as a PDF. Go to Share and Download . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#can-i-download-the-reports-as-a-pdf",
+    "relUrl": "/docs/resources/faqs/#can-i-download-the-reports-as-a-pdf"
+  },"60": {
+    "doc": "FAQ",
+    "title": "Can I edit an Event?",
+    "content": "Once the start date of an event has passed, it cannot be edited. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#can-i-edit-an-event",
+    "relUrl": "/docs/resources/faqs/#can-i-edit-an-event"
+  },"61": {
+    "doc": "FAQ",
+    "title": "Can we add this course &lt; course name &gt;?",
+    "content": "Please contact your regional manager for any course catalog request updates. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#can-we-add-this-course--course-name-",
+    "relUrl": "/docs/resources/faqs/#can-we-add-this-course--course-name-"
+  },"62": {
+    "doc": "FAQ",
+    "title": "How are contacts counted?",
+    "content": "Texts, emails, and calls are logged and tracked. Therefore, you should send a text or email through D+D. If you choose to call the student, please enter a note. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-are-contacts-counted",
+    "relUrl": "/docs/resources/faqs/#how-are-contacts-counted"
+  },"63": {
+    "doc": "FAQ",
+    "title": "How can I clear the cache and cookies of my browser?",
+    "content": "Here are the simple steps on how you can clear your browser’s cache and cookies: . | Right-click on any page and select the Inspect option | Right-click on the reload button on top of the left side of the browser and select the Empty Cache and Hard reload option. | . Video is available under Video Tutorials . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-can-i-clear-the-cache-and-cookies-of-my-browser",
+    "relUrl": "/docs/resources/faqs/#how-can-i-clear-the-cache-and-cookies-of-my-browser"
+  },"64": {
+    "doc": "FAQ",
+    "title": "How can I filter or see other teacher’s roster?",
+    "content": "To access another teacher’s roster, please use the global search bar located under the L4L logo. Type in the teacher’s name and press ‘enter’. Next, click on their student list. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-can-i-filter-or-see-other-teachers-roster",
+    "relUrl": "/docs/resources/faqs/#how-can-i-filter-or-see-other-teachers-roster"
+  },"65": {
+    "doc": "FAQ",
+    "title": "How can I record an appointment or missed appointment?",
+    "content": "To schedule an appointment, simply click on the “Appointment” button in the Action Box. In the event that you miss an appointment, report it by clicking on the “Missed Appointment” button also located in the Action Box. It’s important to note that there’s no need to create a separate note when using these features, as the information is automatically sent to the contact manager. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-can-i-record-an-appointment-or-missed-appointment",
+    "relUrl": "/docs/resources/faqs/#how-can-i-record-an-appointment-or-missed-appointment"
+  },"66": {
+    "doc": "FAQ",
+    "title": "How can I reset my password?",
+    "content": "Step by step procedure: . | Click on ‘Forgot Password’ | Enter your email address | Click on ‘Reset Password’ | Check your email for the verification code | Copy and paste the verification code in the space provided | Enter your new password | Then hit ‘Reset Password’ | And now you will be able to log in using your new credentials | . Video is available under Video Tutorials . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-can-i-reset-my-password",
+    "relUrl": "/docs/resources/faqs/#how-can-i-reset-my-password"
+  },"67": {
+    "doc": "FAQ",
+    "title": "How can I update the incorrect parent’s phone number?",
+    "content": "If the parent’s phone number is incorrect, then they (i.e operation team at your site) need to change it on the SIS. As we get all the data from the SIS. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-can-i-update-the-incorrect-parents-phone-number",
+    "relUrl": "/docs/resources/faqs/#how-can-i-update-the-incorrect-parents-phone-number"
+  },"68": {
+    "doc": "FAQ",
+    "title": "How do I convert a standard user to tech administrator?",
+    "content": "To convert a standard user to tech administrator, go to Edit Users and follow the instructions. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-do-i-convert-a-standard-user-to-tech-administrator",
+    "relUrl": "/docs/resources/faqs/#how-do-i-convert-a-standard-user-to-tech-administrator"
+  },"69": {
+    "doc": "FAQ",
+    "title": "How do I zoom in and out of my browser?",
+    "content": "You can click on the link below to learn how to Zoom out on Chrome. Article link here:https://support.google.com/chrome/answer/96810?hl=en&amp;co=GENIE.Platform%3DDesktop . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-do-i-zoom-in-and-out-of-my-browser",
+    "relUrl": "/docs/resources/faqs/#how-do-i-zoom-in-and-out-of-my-browser"
+  },"70": {
+    "doc": "FAQ",
+    "title": "How I can provide feedback?",
+    "content": "The Data+Design team would love to hear from you. If you have feedback or inquiries, you can provide them within the Data+Design Dashboard page. Click the question mark icon on the lower portion of the dashboard and follow the instructions. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-i-can-provide-feedback",
+    "relUrl": "/docs/resources/faqs/#how-i-can-provide-feedback"
+  },"71": {
+    "doc": "FAQ",
+    "title": "How many dashboards can I have?",
+    "content": "You can have any number of dashboards. We recommend to keep only the dashboards that are relevant to your users. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#how-many-dashboards-can-i-have",
+    "relUrl": "/docs/resources/faqs/#how-many-dashboards-can-i-have"
+  },"72": {
+    "doc": "FAQ",
+    "title": "I can’t drill down to the student list - what should I do?",
+    "content": "You will not be able to drill unless you have switched to ‘Local View’ . From the dashboard navigation bar, click ‘Global View’ in order to switch to ‘Local View’. If all else fails, please contact tech support. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#i-cant-drill-down-to-the-student-list---what-should-i-do",
+    "relUrl": "/docs/resources/faqs/#i-cant-drill-down-to-the-student-list---what-should-i-do"
+  },"73": {
+    "doc": "FAQ",
+    "title": "I sent the recurring messages, but my student’s parents said they never recieved the message",
+    "content": "For the parents to be included in the SMS, the “include parent/guardian in Text?” must be checked . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#i-sent-the-recurring-messages-but-my-students-parents-said-they-never-recieved-the-message",
+    "relUrl": "/docs/resources/faqs/#i-sent-the-recurring-messages-but-my-students-parents-said-they-never-recieved-the-message"
+  },"74": {
+    "doc": "FAQ",
+    "title": "Some students leave then come back to the program, Do their previous data disappear such as SI, Appointments, Contact notes, Absences, ETC?",
+    "content": "Once a student is archived, they will no longer appear for that user. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#some-students-leave-then-come-back-to-the-program-do-their-previous-data-disappear-such-as-si-appointments-contact-notes-absences-etc",
+    "relUrl": "/docs/resources/faqs/#some-students-leave-then-come-back-to-the-program-do-their-previous-data-disappear-such-as-si-appointments-contact-notes-absences-etc"
+  },"75": {
+    "doc": "FAQ",
+    "title": "What happens when a Student switches Teacher?",
+    "content": "The Learning Plan is the only thing that will be transferred, while everything else will remain in its current state. This means that items such as appointments, appointment reminders, and recurring messages will not be transferred. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#what-happens-when-a-student-switches-teacher",
+    "relUrl": "/docs/resources/faqs/#what-happens-when-a-student-switches-teacher"
+  },"76": {
+    "doc": "FAQ",
+    "title": "What is the best browser to use or access data design?",
+    "content": "Data Design works with any web browser but it works best with Safari, Chrome, and Firefox. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#what-is-the-best-browser-to-use-or-access-data-design",
+    "relUrl": "/docs/resources/faqs/#what-is-the-best-browser-to-use-or-access-data-design"
+  },"77": {
+    "doc": "FAQ",
+    "title": "What user role should I have to use dashboards?",
+    "content": "All users can view dashboards and set up alerts on indicator changes. Only tech administrators can setup a Dashboard. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#what-user-role-should-i-have-to-use-dashboards",
+    "relUrl": "/docs/resources/faqs/#what-user-role-should-i-have-to-use-dashboards"
+  },"78": {
+    "doc": "FAQ",
+    "title": "Where do I find numbers, actual numbers for the number of students enrolled in a certain region?",
+    "content": "You can go to Active Students KPI and filter by Center then choose &lt;the region you desired) . video is available under Video Tutorials . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#where-do-i-find-numbers-actual-numbers-for-the-number-of-students-enrolled-in-a-certain-region",
+    "relUrl": "/docs/resources/faqs/#where-do-i-find-numbers-actual-numbers-for-the-number-of-students-enrolled-in-a-certain-region"
+  },"79": {
+    "doc": "FAQ",
+    "title": "Where would I find the total number of english language learners and long-term english learners?",
+    "content": "From your dashboard, scroll all the way down till you see the “English Learner KPI”, choose from the cards then filter accordingly. Video is available under Video Tutorials . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#where-would-i-find-the-total-number-of-english-language-learners-and-long-term-english-learners",
+    "relUrl": "/docs/resources/faqs/#where-would-i-find-the-total-number-of-english-language-learners-and-long-term-english-learners"
+  },"80": {
+    "doc": "FAQ",
+    "title": "Why am I getting an error that the server is taking too long when loading dashboard?",
+    "content": "Apparent delays downloading from Dashboard’s server can be caused by many things, but are often the result of antivirus software or a firewall used by your organization. After checking with your own IT administrators, if you are still unable to download the dashboard, please ask the Dashboard Desk for assistance. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-am-i-getting-an-error-that-the-server-is-taking-too-long-when-loading-dashboard",
+    "relUrl": "/docs/resources/faqs/#why-am-i-getting-an-error-that-the-server-is-taking-too-long-when-loading-dashboard"
+  },"81": {
+    "doc": "FAQ",
+    "title": "Why am I receiving E-mail notification when someone sends me an SMS?",
+    "content": "This is a feature that already exists as part of the messaging system. When someone sends you a text via the system, you will receive an email notification. You have the option to respond to the message via email or directly through the communication panel. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-am-i-receiving-e-mail-notification-when-someone-sends-me-an-sms",
+    "relUrl": "/docs/resources/faqs/#why-am-i-receiving-e-mail-notification-when-someone-sends-me-an-sms"
+  },"82": {
+    "doc": "FAQ",
+    "title": "Why are my withdrawn students still showing up on my roster?",
+    "content": "We have recently released a new feature. Here’s a description of what happens when a student is deactivated from the data files we receive from School Pathways: . | The student’s name will be greyed-out, but they will remain on the Student List for two weeks. | During those two weeks, the Learning Plan (LP) can still be adjusted, even though the student is no longer in the data file. | After two weeks, the student will be moved to an archived student section, where teachers and other authorized personnel can still access their records. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-are-my-withdrawn-students-still-showing-up-on-my-roster",
+    "relUrl": "/docs/resources/faqs/#why-are-my-withdrawn-students-still-showing-up-on-my-roster"
+  },"83": {
+    "doc": "FAQ",
+    "title": "Why are SIS and D+D showing the same information?",
+    "content": "Based on our knowledge, we get the data at 11:59 pm every night and the data that’s reflected on that data that we get at 11:59 pm is what you will see in the morning. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-are-sis-and-dd-showing-the-same-information",
+    "relUrl": "/docs/resources/faqs/#why-are-sis-and-dd-showing-the-same-information"
+  },"84": {
+    "doc": "FAQ",
+    "title": "Why can I not send an SMS message to my student?",
+    "content": "Please make sure that the student has a phone number listed on his/her profile. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-can-i-not-send-an-sms-message-to-my-student",
+    "relUrl": "/docs/resources/faqs/#why-can-i-not-send-an-sms-message-to-my-student"
+  },"85": {
+    "doc": "FAQ",
+    "title": "Why do I get an error message sometimes when sending SMS messages? Does taht mean none of the messages went through?",
+    "content": "Absolutely not, you can always check your message history to verify the status of your sent SMS/email. And kindly report it to us whenever you get these error messages so we can solve them accordingly. Video is available in video tutorials . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-do-i-get-an-error-message-sometimes-when-sending-sms-messages-does-taht-mean-none-of-the-messages-went-through",
+    "relUrl": "/docs/resources/faqs/#why-do-i-get-an-error-message-sometimes-when-sending-sms-messages-does-taht-mean-none-of-the-messages-went-through"
+  },"86": {
+    "doc": "FAQ",
+    "title": "Why do I still withdrawn students as active in my roster?",
+    "content": "These students still appear as active in our system as we have to reflect every single student that is in the data file that is given to us. So, for these students to be removed from our database, please make sure that those students are no longer active in the SIS. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-do-i-still-withdrawn-students-as-active-in-my-roster",
+    "relUrl": "/docs/resources/faqs/#why-do-i-still-withdrawn-students-as-active-in-my-roster"
+  },"87": {
+    "doc": "FAQ",
+    "title": "Why do my notes show in SMS too?",
+    "content": "If you click on ’text’ under the CONTACT METHOD then it will be shown in your notes and SMS too. However, if you select the other options like ‘phone’, ‘remote session’, ‘email’, and the rest or just leave it to the default ‘in person’, then it will just be under your notes. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-do-my-notes-show-in-sms-too",
+    "relUrl": "/docs/resources/faqs/#why-do-my-notes-show-in-sms-too"
+  },"88": {
+    "doc": "FAQ",
+    "title": "Why do my students appear twice on my roster?",
+    "content": "The reason why the student appears twice is because they were deactivated in one school, but subsequently enrolled in another school that you have permission to access. Don’t worry the deactivated student will disappear after 2 weeks. Just an added information, we put a little icon next to the greyed-out student, and when you mouse over it - you’ll see a note that says “student is no longer active at Xxx site” . ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-do-my-students-appear-twice-on-my-roster",
+    "relUrl": "/docs/resources/faqs/#why-do-my-students-appear-twice-on-my-roster"
+  },"89": {
+    "doc": "FAQ",
+    "title": "Why I can not update my student’s phone numbers?",
+    "content": "Please make sure that the cell number format you are trying to input is correct. Kindly fill up both the “Most Recent Student #” and “Student Cell Phone” then click SAVE and the numbers will be updated properly. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-i-can-not-update-my-students-phone-numbers",
+    "relUrl": "/docs/resources/faqs/#why-i-can-not-update-my-students-phone-numbers"
+  },"90": {
+    "doc": "FAQ",
+    "title": "Why is my role say ‘other’ or ‘hqt’, what does that mean?",
+    "content": "We would like to point out that there is no difference between a ‘teacher’ and then ‘other’ or ‘HQT’ in terms of functionality. The only difference is that a teacher has a roster attached to them. But in terms of functions, all of these roles have the same functions. You can also add students by clicking on the plus sign ‘+’ and also create groups by clicking on the ‘upload cohort’. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-is-my-role-say-other-or-hqt-what-does-that-mean",
+    "relUrl": "/docs/resources/faqs/#why-is-my-role-say-other-or-hqt-what-does-that-mean"
+  },"91": {
+    "doc": "FAQ",
+    "title": "Why is my student not have a phone number on his profile?",
+    "content": "As you are aware, the phone numbers are derived from the SIS, so please double-check that the SIS contains their phone number. If it does, reach out to us by clicking the help or “?” button and send us a screenshot from SIS and we will take it from there. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-is-my-student-not-have-a-phone-number-on-his-profile",
+    "relUrl": "/docs/resources/faqs/#why-is-my-student-not-have-a-phone-number-on-his-profile"
+  },"92": {
+    "doc": "FAQ",
+    "title": "Why is my student not showing on my roster?",
+    "content": "For a student to be included in the roster; she should be enrolled and a class has been assigned to her. If she is indeed enrolled, then we will let your L4L tech services know so they can correct the data field they are sending to us. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/#why-is-my-student-not-showing-on-my-roster",
+    "relUrl": "/docs/resources/faqs/#why-is-my-student-not-showing-on-my-roster"
+  },"93": {
+    "doc": "FAQ",
+    "title": "FAQ",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/faqs/",
+    "relUrl": "/docs/resources/faqs/"
+  },"94": {
+    "doc": "Filter data",
+    "title": "Filter data",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/filter%20data/",
+    "relUrl": "/docs/video%20tutorials/filter%20data/"
+  },"95": {
+    "doc": "Filter data",
+    "title": "Table of contents",
+    "content": ". | Filter data | Global filter | Local filter | Student drill down filter | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/filter%20data/#table-of-contents",
+    "relUrl": "/docs/video%20tutorials/filter%20data/#table-of-contents"
+  },"96": {
+    "doc": "Filter data",
+    "title": "Filter data",
+    "content": "In this tutorial, we are going to learn about the basics of filtering. In the dashboard, we can filter data to see just the results we want to see based on a criteria we specify. ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/filter%20data/",
+    "relUrl": "/docs/video%20tutorials/filter%20data/"
+  },"97": {
+    "doc": "Filter data",
+    "title": "Global filter",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/filter%20data/#global-filter",
+    "relUrl": "/docs/video%20tutorials/filter%20data/#global-filter"
+  },"98": {
+    "doc": "Filter data",
+    "title": "Local filter",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/filter%20data/#local-filter",
+    "relUrl": "/docs/video%20tutorials/filter%20data/#local-filter"
+  },"99": {
+    "doc": "Filter data",
+    "title": "Student drill down filter",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/filter%20data/#student-drill-down-filter",
+    "relUrl": "/docs/video%20tutorials/filter%20data/#student-drill-down-filter"
+  },"100": {
+    "doc": "Appy filters to dashboard",
+    "title": "Appy filters to dashboard",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/filter-dashboard/",
+    "relUrl": "/docs/extending-productivity/filter-dashboard/"
+  },"101": {
+    "doc": "Appy filters to dashboard",
+    "title": "Table of contents",
+    "content": ". | Apply global filter to the dashboard | Apply local filter to an indicator | . You can select specific KPI to apply the filter to or apply it globally to all KPI that use the same data source or related data sources. ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/filter-dashboard/#table-of-contents",
+    "relUrl": "/docs/extending-productivity/filter-dashboard/#table-of-contents"
+  },"102": {
+    "doc": "Appy filters to dashboard",
+    "title": "Apply global filter to the dashboard",
+    "content": "Filters that use this option are global across multiple KPIs. Any changes you make to the filter affects all of those dashboard. To apply global filters to indicators via dashboard main page, follow these steps: . | Navigate the dashboard and click the Global Filters button located above the sections. A new set of controls appears just below the Global Filters button. | Click on the plus (+) sign, then select the appropriate filter by checking on the boxes. | Click the Add button, then click the GO! button to apply filter. | . If you wish the filters to be saved, click the Save Filters to Page button, otherwise, click the Clear Filters button. ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/filter-dashboard/#apply-global-filter-to-the-dashboard",
+    "relUrl": "/docs/extending-productivity/filter-dashboard/#apply-global-filter-to-the-dashboard"
+  },"103": {
+    "doc": "Appy filters to dashboard",
+    "title": "Apply local filter to an indicator",
+    "content": "Filters that use this option enables you to refine an analysis and any changes you make only affects only to a specific filter. To apply local filters to indicators, follow these steps: . | Navigate the dashboard and once you’ve found the indicator, click the KPI name to drill down. | Click the Gear icon, then select Filter. | Click the plus (+) sign, then check the boxes next to the filter. | After adding filters, click the Add button. | Click the selected filters, search and check boxes. | Click Apply, then Click GO! to apply filters. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/filter-dashboard/#apply-local-filter-to-an-indicator",
+    "relUrl": "/docs/extending-productivity/filter-dashboard/#apply-local-filter-to-an-indicator"
+  },"104": {
+    "doc": "Filter (global)",
+    "title": "Filter (global)",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/filter-global/",
+    "relUrl": "/docs/student-tracker/filter-global/"
+  },"105": {
+    "doc": "Filter (global)",
+    "title": "Filter (global)",
+    "content": "In this video, we are going to show you how you can filter globally. | On your dashboard, click on the Global Filter | Then on the left side, click on ‘+’ to apply multiple KPIs | A window will pop out for your desired selection | Put a tick mark then click on ‘Add’ | Apply more filters and click on ‘Apply’ | Once filters have been applied, hot on ‘Go’ | Your dashboard will show you the results base on the filters applied | To remove the filters, click on the ‘delete’ button | Then hit on ‘Go’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/filter-global/",
+    "relUrl": "/docs/student-tracker/filter-global/"
+  },"106": {
+    "doc": "Filter (local)",
+    "title": "Filter (local)",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/filter-local/",
+    "relUrl": "/docs/student-tracker/filter-local/"
+  },"107": {
+    "doc": "Filter (local)",
+    "title": "Filter (local)",
+    "content": "In this video, we are going to show you how you can filter locally. | On your dashboard, scroll down to the KPI you would like to filter | Click on the gear icon and select Filter | A window will pop out - select the parameters that you want | Then click on ‘Add’ | Apply more filters and click on ‘Apply’ | Once filters have been applied, hot on ‘Go’ | Your dashboard will show you the results base on the filters applied | To remove the filters, click on the ‘delete’ button | Then hit on ‘Go’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/filter-local/",
+    "relUrl": "/docs/student-tracker/filter-local/"
+  },"108": {
+    "doc": "For Students",
+    "title": "Tutoring for Students",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students/#tutoring-for-students",
+    "relUrl": "/docs/tutoring/for-students/#tutoring-for-students"
+  },"109": {
+    "doc": "For Students",
+    "title": "For Students",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students/",
+    "relUrl": "/docs/tutoring/for-students/"
+  },"110": {
+    "doc": "How to login as a student",
+    "title": "How to login as a student",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students1/",
+    "relUrl": "/docs/tutoring/for-students1/"
+  },"111": {
+    "doc": "How to login as a student",
+    "title": "How to login as a student",
+    "content": "In this video, we are going to show you How to login as a student. | Open your web browser. | Enter the following URL in the browser’s address bar: https://tutoring.l4l.datadesign.io | Provide your student email address. | Click on the ‘Send OTP’ button. | You will receive a One-Time Password (OTP) on the email address you entered. | Enter the valid OTP in the appropriate field. | Click on the ‘Login’ button to proceed. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students1/",
+    "relUrl": "/docs/tutoring/for-students1/"
+  },"112": {
+    "doc": "How to request tutoring",
+    "title": "How to request tutoring",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students2/",
+    "relUrl": "/docs/tutoring/for-students2/"
+  },"113": {
+    "doc": "How to request tutoring",
+    "title": "How to request tutoring",
+    "content": "In this video, we are going to show you How to request tutoring. | Enter below url into browser https://tutoring.l4l.datadesign.io/ | Enter student login credentials | Click on profile symbol on top of left conversation list. | Enter description and click on Submit button. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students2/",
+    "relUrl": "/docs/tutoring/for-students2/"
+  },"114": {
+    "doc": "How to chat with a tutor",
+    "title": "How to chat with a tutor",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students3/",
+    "relUrl": "/docs/tutoring/for-students3/"
+  },"115": {
+    "doc": "How to chat with a tutor",
+    "title": "How to chat with a tutor",
+    "content": "In this video, we are going to show you How to chat with a tutor. | Open your web browser. | Enter the following URL in the browser’s address bar: https://tutoring.l4l.datadesign.io | Select tutor chat conversation from left sidebar | Student and tutor can chat each other. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students3/",
+    "relUrl": "/docs/tutoring/for-students3/"
+  },"116": {
+    "doc": "How to join a meeting",
+    "title": "How to join a meeting",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students4/",
+    "relUrl": "/docs/tutoring/for-students4/"
+  },"117": {
+    "doc": "How to join a meeting",
+    "title": "How to join a meeting",
+    "content": "In this video, we are going to show you How to join a meeting. | Open your web browser and enter the following URL: https://tutoring.l4l.datadesign.io | Login using your student credentials | From the left sidebar, select “Tutor Meeting Conversation”. | On the top-right side of the screen, click on “Join Meeting”. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students4/",
+    "relUrl": "/docs/tutoring/for-students4/"
+  },"118": {
+    "doc": "How to view previous meeting chat, recording, whiteboard and transcript",
+    "title": "How to view previous meeting chat, recording, whiteboard and transcript",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students5/",
+    "relUrl": "/docs/tutoring/for-students5/"
+  },"119": {
+    "doc": "How to view previous meeting chat, recording, whiteboard and transcript",
+    "title": "How to view previous meeting chat, recording, whiteboard and transcript",
+    "content": "In this video, we are going to show you How to view previous meeting chat, recording, whiteboard and transcript. | Open your web browser and enter the following URL: https://tutoring.l4l.datadesign.io | Login using your student or tutor credentials. | From the left sidebar, select “Tutor Meeting Conversation”. | On the top-right side of the screen, click on the “View Recording” button. | Play the recording and then close it. | Next, click on the “View Transcript” button located on the top-right side. | Lastly, click on the “View Whiteboard Session” button on the top-right side. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students5/",
+    "relUrl": "/docs/tutoring/for-students5/"
+  },"120": {
+    "doc": "How to create an appointment with a tutor/teacher",
+    "title": "How to create an appointment with a tutor/teacher",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students6/",
+    "relUrl": "/docs/tutoring/for-students6/"
+  },"121": {
+    "doc": "How to create an appointment with a tutor/teacher",
+    "title": "How to create an appointment with a tutor/teacher",
+    "content": "In this video, we are going to show you How to create an appointment with a tutor/teacher. | Open your web browser and enter the following URL: https://tutoring.l4l.datadesign.io | Login using your student credentials. | From the left sidebar, select any chat conversation. | On the top right side of the chat conversation, click on the “Settings” button. | Hover your mouse over the “Appointment” option and click on the “Create” option. | Fill out the appointment form with the required information. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students6/",
+    "relUrl": "/docs/tutoring/for-students6/"
+  },"122": {
+    "doc": "How to submit meeting feedback",
+    "title": "How to submit meeting feedback",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students7/",
+    "relUrl": "/docs/tutoring/for-students7/"
+  },"123": {
+    "doc": "How to submit meeting feedback",
+    "title": "How to submit meeting feedback",
+    "content": "In this video, we are going to show you How to submit meeting feedback. | Open your web browser and enter the following URL: https://tutoring.l4l.datadesign.io | Login using your student credentials. | From the left sidebar, select any Meeting conversation. | Look for the feedback symbol next to the meeting title and click on it. | Fill out the comment box with your feedback and provide a rating. Then, click on the “Submit” button. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students7/",
+    "relUrl": "/docs/tutoring/for-students7/"
+  },"124": {
+    "doc": "How to send emojis and attachments in chat",
+    "title": "How to send emojis and attachments in chat",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students8/",
+    "relUrl": "/docs/tutoring/for-students8/"
+  },"125": {
+    "doc": "How to send emojis and attachments in chat",
+    "title": "How to send emojis and attachments in chat",
+    "content": "In this video, we are going to show you How to send emojis and attachments in chat. | Open your web browser and enter the following URL: https://tutoring.l4l.datadesign.io | Login using your Student or Tutor credentials. | From the left sidebar, select any chat conversation. | At the bottom left side of the chat interface, you will find icons for emojis and attachments. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-students8/",
+    "relUrl": "/docs/tutoring/for-students8/"
+  },"126": {
+    "doc": "For Tutor Admins",
+    "title": "Tutoring for Tutor Admins",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutor-admins/#tutoring-for-tutor-admins",
+    "relUrl": "/docs/tutoring/for-tutor-admins/#tutoring-for-tutor-admins"
+  },"127": {
+    "doc": "For Tutor Admins",
+    "title": "For Tutor Admins",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutor-admins/",
+    "relUrl": "/docs/tutoring/for-tutor-admins/"
+  },"128": {
+    "doc": "For Tutors",
+    "title": "Tutoring for Tutors",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors/#tutoring-for-tutors",
+    "relUrl": "/docs/tutoring/for-tutors/#tutoring-for-tutors"
+  },"129": {
+    "doc": "For Tutors",
+    "title": "For Tutors",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors/",
+    "relUrl": "/docs/tutoring/for-tutors/"
+  },"130": {
+    "doc": "How to login as a tutor",
+    "title": "How to login as a tutor",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors1/",
+    "relUrl": "/docs/tutoring/for-tutors1/"
+  },"131": {
+    "doc": "How to login as a tutor",
+    "title": "How to login as a tutor",
+    "content": "In this video, we are going to show you How to login as a tutor. | Open your web browser. | Enter the following URL in the browser’s address bar: https://tutoring.l4l.datadesign.io | Select Tutor Login | Enter your Username and Password into the appropriate fields | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors1/",
+    "relUrl": "/docs/tutoring/for-tutors1/"
+  },"132": {
+    "doc": "How to chat with a student",
+    "title": "How to chat with a student",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors2/",
+    "relUrl": "/docs/tutoring/for-tutors2/"
+  },"133": {
+    "doc": "How to chat with a student",
+    "title": "How to chat with a student",
+    "content": "In this video, we are going to show you How to chat with a student. | Open your web browser. | Enter the following URL in the browser’s address bar: https://tutoring.l4l.datadesign.io | Select a student on the chat conversation from the left sidebar | Now the Student and tutor can chat with each other. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors2/",
+    "relUrl": "/docs/tutoring/for-tutors2/"
+  },"134": {
+    "doc": "How to start a meeting",
+    "title": "How to start a meeting",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors3/",
+    "relUrl": "/docs/tutoring/for-tutors3/"
+  },"135": {
+    "doc": "How to start a meeting",
+    "title": "How to start a meeting",
+    "content": "In this video, we are going to show you How to start a meeting. | Open your web browser and enter the following URL: https://l4l.datadesign.io | Login using your tutor credentials. | From the left sidebar, select “Tutoring”. | On the top-right side of the page, click on the “Start Meeting” button. | Enter a title for the meeting and select the students you want to add to the meeting. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors3/",
+    "relUrl": "/docs/tutoring/for-tutors3/"
+  },"136": {
+    "doc": "How to view previous meeting chat, recording, whiteboard and transcript",
+    "title": "How to view previous meeting chat, recording, whiteboard and transcript",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors4/",
+    "relUrl": "/docs/tutoring/for-tutors4/"
+  },"137": {
+    "doc": "How to view previous meeting chat, recording, whiteboard and transcript",
+    "title": "How to view previous meeting chat, recording, whiteboard and transcript",
+    "content": "In this video, we are going to show you How to view previous meeting chat, recording, whiteboard and transcript. | Open your web browser and enter the following URL: https://l4l.datadesign.io | Login using your student or tutor credentials. | From the left sidebar, click on the “Tutoring” submenu. | Locate the meeting hyperlink within the “Title” column and click on it. | You will be redirected to the tutoring web application. | On the top-right side of the screen, click on the “View Recording” button. | Play the recording and then close it. | Next, click on the “View Transcript” button located on the top-right side. | Finally, click on the “View Whiteboard Session” button on the top-right side. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors4/",
+    "relUrl": "/docs/tutoring/for-tutors4/"
+  },"138": {
+    "doc": "How to report a student for inappropriate behaviour",
+    "title": "How to report a student for inappropriate behaviour",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors5/",
+    "relUrl": "/docs/tutoring/for-tutors5/"
+  },"139": {
+    "doc": "How to report a student for inappropriate behaviour",
+    "title": "How to report a student for inappropriate behaviour",
+    "content": "In this video, we are going to show you How to report a student for inappropriate behaviour. | Open your web browser and enter the following URL: https://tutoring.l4l.datadesign.io | Login using your tutor credentials. | From the left sidebar, select any chat conversation. | On the top right side of the chat conversation, click on the “Settings” button. | Enter a description of the inappropriate behavior, select the “Report” option, and click on the “OK” button. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors5/",
+    "relUrl": "/docs/tutoring/for-tutors5/"
+  },"140": {
+    "doc": "How to accept/reschedule appointment with student",
+    "title": "How to accept/reschedule appointment with student",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors6/",
+    "relUrl": "/docs/tutoring/for-tutors6/"
+  },"141": {
+    "doc": "How to accept/reschedule appointment with student",
+    "title": "How to accept/reschedule appointment with student",
+    "content": "In this video, we are going to show you How to accept/reschedule appointment with student. | Open your web browser and enter the following URL: https://l4l.datadesign.io/ | Login using your Tutor credentials. | From the left sidebar, click on the “My Student” tab. | On the student tracker, hover your mouse over the calendar action button and click on “Event”. | All created appointments will appear in the Event list. | For each appointment, you will have the options to click “OK” or “Reschedule”. | When you click “OK”, the student will receive an email notification. | If you click “Reschedule”, a reschedule form will appear allowing you to select a new date and time for the appointment. | . Note: Tutors will receive a notification when a student creates an appointment. To view the notification, click on the flag icon located on the top-right side of the screen. Clicking on the “Schedule Meeting” notification will redirect you to the Event List page. ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors6/",
+    "relUrl": "/docs/tutoring/for-tutors6/"
+  },"142": {
+    "doc": "How to send emojis and attachments in chat",
+    "title": "How to send emojis and attachments in chat",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors7/",
+    "relUrl": "/docs/tutoring/for-tutors7/"
+  },"143": {
+    "doc": "How to send emojis and attachments in chat",
+    "title": "How to send emojis and attachments in chat",
+    "content": "In this video, we are going to show you How to send emojis and attachments in chat. | Open your web browser and enter the following URL: https://tutoring.l4l.datadesign.io | Login using your Student or Tutor credentials. | From the left sidebar, select any chat conversation. | At the bottom left side of the chat interface, you will find icons for emojis and attachments. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors7/",
+    "relUrl": "/docs/tutoring/for-tutors7/"
+  },"144": {
+    "doc": "How to add students to a meeting after a meeting has started",
+    "title": "How to add students to a meeting after a meeting has started",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors8/",
+    "relUrl": "/docs/tutoring/for-tutors8/"
+  },"145": {
+    "doc": "How to add students to a meeting after a meeting has started",
+    "title": "How to add students to a meeting after a meeting has started",
+    "content": "In this video, we are going to show you How to add students to a meeting after a meeting has started. | Open your web browser and enter the following URL: https://tutoring.l4l.datadesign.io | Login using your tutor credentials. | From the left sidebar, select “Tutor Meeting Conversation”. | On the top right side of the screen, click on “Join Meeting”. | You will be redirected to the meeting screen. | On the top left sidebar, click on the “Add Student” icon located beside the “Present” option. | The “Invite Other Users” tab will appear. | Select the students you want to add to the meeting. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/for-tutors8/",
+    "relUrl": "/docs/tutoring/for-tutors8/"
+  },"146": {
+    "doc": "How to assign a tutor role",
+    "title": "How to assign a tutor role",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/fot-tutor-admins1/",
+    "relUrl": "/docs/tutoring/fot-tutor-admins1/"
+  },"147": {
+    "doc": "How to assign a tutor role",
+    "title": "How to assign a tutor role",
+    "content": "In this video, we are going to show you How to assign a tutor role. | Open your web browser and enter the following URL: https://l4l.datadesign.io | Login using your Tutor admin credentials. | From the left sidebar, click on the “Tutoring Admin” submenu. | Within the Tutoring Admin section, click on the “Pending Requests” tab. | A list of pending tutor requests will be displayed. | To assign a tutor, click on the “Assign Tutor” button. | Choose the desired tutor from the options provided and click on the “OK” button. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/fot-tutor-admins1/",
+    "relUrl": "/docs/tutoring/fot-tutor-admins1/"
+  },"148": {
+    "doc": "How to view chat between student and a teacher",
+    "title": "How to view chat between student and a teacher",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/fot-tutor-admins2/",
+    "relUrl": "/docs/tutoring/fot-tutor-admins2/"
+  },"149": {
+    "doc": "How to view chat between student and a teacher",
+    "title": "How to view chat between student and a teacher",
+    "content": "In this video, we are going to show you How to view chat between student and a teacher. | Open your web browser and enter the following URL: https://l4l.datadesign.io | Login using your Tutor admin credentials. | From the left sidebar, click on “Tutoring Admin”. | On the Tutoring Admin screen, select “Active Conversations”. | Click on the eye icon in the Conversation column. | You will be redirected to the chat conversation between the student and tutor. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/fot-tutor-admins2/",
+    "relUrl": "/docs/tutoring/fot-tutor-admins2/"
+  },"150": {
+    "doc": "How to access your mini dashboard",
+    "title": "How to access your mini dashboard",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-access-your-mini-dashboard/",
+    "relUrl": "/docs/video%20tutorials/how-to-access-your-mini-dashboard/"
+  },"151": {
+    "doc": "How to access your mini dashboard",
+    "title": "How to access your mini dashboard",
+    "content": "In this video, we are going to show you how to access your mini dashboard. | Click on the Action Box (person icon). | Click on the Mini Dashboard. | A new window will open. | You can customize the sections that you want to see. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-access-your-mini-dashboard/",
+    "relUrl": "/docs/video%20tutorials/how-to-access-your-mini-dashboard/"
+  },"152": {
+    "doc": "How to add an si appointment",
+    "title": "How to add an si appointment",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-add-an-si-appointment/",
+    "relUrl": "/docs/video%20tutorials/how-to-add-an-si-appointment/"
+  },"153": {
+    "doc": "How to add an si appointment",
+    "title": "How to add an si appointment",
+    "content": "In this video, we are going to show you how to add an si appointment. | Choose a student from your roster. | Click on the Action Box. | Select “Appointment” from the menu. | A pop-up window will appear. | Choose the desired date from the calendar. | Click “Submit” to finalize the appointment. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-add-an-si-appointment/",
+    "relUrl": "/docs/video%20tutorials/how-to-add-an-si-appointment/"
+  },"154": {
+    "doc": "How to Add/Delete students",
+    "title": "How to add/delete students",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-add-delete-students/#how-to-adddelete-students",
+    "relUrl": "/docs/video%20tutorials/how-to-add-delete-students/#how-to-adddelete-students"
+  },"155": {
+    "doc": "How to Add/Delete students",
+    "title": "How to add/delete students",
+    "content": "In this video, we are going to show you how you can add/delete students manually. | On your Student tracker, click the ‘+’ sign | A window will pop out with the list of students | Tick all the students you want to add | Then hit OK | Select all students you want to delete | Then click on the ‘x’ sign | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-add-delete-students/#how-to-adddelete-students-1",
+    "relUrl": "/docs/video%20tutorials/how-to-add-delete-students/#how-to-adddelete-students-1"
+  },"156": {
+    "doc": "How to Add/Delete students",
+    "title": "How to Add/Delete students",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-add-delete-students/",
+    "relUrl": "/docs/video%20tutorials/how-to-add-delete-students/"
+  },"157": {
+    "doc": "How to add students to the existing cohort group",
+    "title": "How to add students to the existing cohort group",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-add-students-to-the-existing-cohort-group/",
+    "relUrl": "/docs/video%20tutorials/how-to-add-students-to-the-existing-cohort-group/"
+  },"158": {
+    "doc": "How to add students to the existing cohort group",
+    "title": "How to add students to the existing cohort group",
+    "content": "In this video, we are going to show you how to add students to your existing cohort group. | Click on the Filter at the top right corner | Click the ‘+’ sign | From the dropdown select, ‘My Groups’ then click ‘Add’ | Click on the ‘My Groups’, and from the dropdown select the file name you just created | And hit Apply | Then click Go | Click ‘Add’ then select the students from the list | Put a checkmark on the desired student | Then hit ‘Ok’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-add-students-to-the-existing-cohort-group/",
+    "relUrl": "/docs/video%20tutorials/how-to-add-students-to-the-existing-cohort-group/"
+  },"159": {
+    "doc": "How to change timezone",
+    "title": "How to change timezone",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-change-timezone/",
+    "relUrl": "/docs/video%20tutorials/how-to-change-timezone/"
+  },"160": {
+    "doc": "How to change timezone",
+    "title": "How to change timezone",
+    "content": "In this video, we are going to show you how to change your dashboard timezone. | Click your profile found at the top right corner of your dashboard | A window will pop out | Under ‘user timezone’, select the timezone you are in | Then click on ‘update’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-change-timezone/",
+    "relUrl": "/docs/video%20tutorials/how-to-change-timezone/"
+  },"161": {
+    "doc": "How to clear cache and cookies",
+    "title": "How to clear cache and cookies",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-clear-cache-and-cookies/",
+    "relUrl": "/docs/video%20tutorials/how-to-clear-cache-and-cookies/"
+  },"162": {
+    "doc": "How to clear cache and cookies",
+    "title": "How to clear cache and cookies",
+    "content": "In this video, we are going to show you how to clear your browser’s cache and cookies. | Right-click on any page | Then select the ‘Inspect’ option | Right-click on reload button found on the top left of the browser | Then select the ‘Empty Cache and Hard Reload’ option | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-clear-cache-and-cookies/",
+    "relUrl": "/docs/video%20tutorials/how-to-clear-cache-and-cookies/"
+  },"163": {
+    "doc": "How to create cohort",
+    "title": "How to create cohort",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-create-cohort/",
+    "relUrl": "/docs/video%20tutorials/how-to-create-cohort/"
+  },"164": {
+    "doc": "How to create cohort",
+    "title": "How to create cohort",
+    "content": "In this video, we are going to show you how to create a cohort group. | Click the admin section (person icon) at the top right corner | Select upload cohort | Click on ‘Add’ | Select the students you want to include in your group then hit ‘OK’ | Then click on Next | Select ’New’ | Type in the filename under ‘Cohort Name’ | Select ‘yes’ under Filter | Select ‘Add new, replace existing and delete missing records’ under Import Type | Then ’Submit’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-create-cohort/",
+    "relUrl": "/docs/video%20tutorials/how-to-create-cohort/"
+  },"165": {
+    "doc": "How to delete a missed appointment",
+    "title": "How to delete a missed appointment",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-delete-a-missed-appointment/",
+    "relUrl": "/docs/video%20tutorials/how-to-delete-a-missed-appointment/"
+  },"166": {
+    "doc": "How to delete a missed appointment",
+    "title": "How to delete a missed appointment",
+    "content": "In this video, we are going to show you how to delete a missed appointment. | Access the Student Profile. | Navigate to the Contact Notes section. | Locate the missed appointment you wish to delete and click on the ‘x’ icon to select it. | Confirm that you want to delete the missed appointment by clicking on the “Confirm” button. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-delete-a-missed-appointment/",
+    "relUrl": "/docs/video%20tutorials/how-to-delete-a-missed-appointment/"
+  },"167": {
+    "doc": "How to delete an event",
+    "title": "How to delete an event",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-delete-an-event/",
+    "relUrl": "/docs/video%20tutorials/how-to-delete-an-event/"
+  },"168": {
+    "doc": "How to delete an event",
+    "title": "How to delete an event",
+    "content": "In this video, we are going to show you how to delete an event. | Click on the “Event” section, which is represented by a calendar icon located in the top right corner of the screen. | Select the specific event you wish to delete. | A new window will appear, displaying a list of your events. | Identify and select the event you want to remove by clicking on the trashcan icon associated with it. | To proceed with deleting the event, click on the “Confirm” button. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-delete-an-event/",
+    "relUrl": "/docs/video%20tutorials/how-to-delete-an-event/"
+  },"169": {
+    "doc": "How to delete cohort group",
+    "title": "How to delete cohort group",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-delete-cohort-group/",
+    "relUrl": "/docs/video%20tutorials/how-to-delete-cohort-group/"
+  },"170": {
+    "doc": "How to delete cohort group",
+    "title": "How to delete cohort group",
+    "content": "In this video, we are going to show you how to delete your cohort group. | Click on the Filter at the top right corner | Click the ‘+’ sign | From the dropdown select, ‘My Groups’ then click ‘Add’ | Click on the ‘My Groups’, and from the dropdown select the file name you just created | And hit Apply | Then click Go | Put a checkmark on the desired students | Then click ‘Delete’ | Confirm by clicking ‘Ok’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-delete-cohort-group/",
+    "relUrl": "/docs/video%20tutorials/how-to-delete-cohort-group/"
+  },"171": {
+    "doc": "How to delete students from the existing cohort group",
+    "title": "How to delete students from the existing cohort group",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-delete-students-from-the-existing-cohort-group/",
+    "relUrl": "/docs/video%20tutorials/how-to-delete-students-from-the-existing-cohort-group/"
+  },"172": {
+    "doc": "How to delete students from the existing cohort group",
+    "title": "How to delete students from the existing cohort group",
+    "content": "In this video, we are going to show you how to delete students from your existing cohort group. | Click on the Filter at the top right corner | Click the ‘+’ sign | From the dropdown select, ‘My Groups’ then click ‘Add’ | Click on the ‘My Groups’, and from the dropdown select the file name you just created | And hit Apply | Then click Go | Put a checkmark on the desired students | Then click ‘Delete’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-delete-students-from-the-existing-cohort-group/",
+    "relUrl": "/docs/video%20tutorials/how-to-delete-students-from-the-existing-cohort-group/"
+  },"173": {
+    "doc": "How to edit an event",
+    "title": "How to edit an event",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-edit-an-event/",
+    "relUrl": "/docs/video%20tutorials/how-to-edit-an-event/"
+  },"174": {
+    "doc": "How to edit an event",
+    "title": "How to edit an event",
+    "content": "In this video, we are going to show you how to edit an event. | Click on the “Event” section, which is represented by a calendar icon located in the top right corner of the screen. | Select the specific event you wish to edit. | A new window will appear, displaying a list of your events. | Identify and select the event you want to edit by clicking on its title. | Make the necessary changes to the event according to your needs. | Once you have made your desired changes, click on the “Save” button to save the updated information. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-edit-an-event/",
+    "relUrl": "/docs/video%20tutorials/how-to-edit-an-event/"
+  },"175": {
+    "doc": "How to edit recurring sms/email",
+    "title": "How to edit recurring sms/email",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-edit-recurring-sms-email/",
+    "relUrl": "/docs/video%20tutorials/how-to-edit-recurring-sms-email/"
+  },"176": {
+    "doc": "How to edit recurring sms/email",
+    "title": "How to edit recurring sms/email",
+    "content": "In this video, we are going to show you how to edit, modify and disable your scheduled recurring SMS/email. | On the student tracker, select all students | Then click the admin section (person icon) | Then select View Schedulers | Your email/SMS history will show | On the right side of each message, there are 3 dots | You have the option to edit the schedule, view history, or disable | Select your preference and it will apply automatically | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-edit-recurring-sms-email/",
+    "relUrl": "/docs/video%20tutorials/how-to-edit-recurring-sms-email/"
+  },"177": {
+    "doc": "How to filter (global)",
+    "title": "How to filter (global)",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-filter-global/",
+    "relUrl": "/docs/video%20tutorials/how-to-filter-global/"
+  },"178": {
+    "doc": "How to filter (global)",
+    "title": "How to filter (global)",
+    "content": "In this video, we are going to show you how you can filter globally. | On your dashboard, click on the Global Filter | Then on the left side, click on ‘+’ to apply multiple KPIs | A window will pop out for your desired selection | Put a tick mark then click on ‘Add’ | Apply more filters and click on ‘Apply’ | Once filters have been applied, hot on ‘Go’ | Your dashboard will show you the results base on the filters applied | To remove the filters, click on the ‘delete’ button | Then hit on ‘Go’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-filter-global/",
+    "relUrl": "/docs/video%20tutorials/how-to-filter-global/"
+  },"179": {
+    "doc": "How to filter (local)",
+    "title": "How to filter (local)",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-filter-local/",
+    "relUrl": "/docs/video%20tutorials/how-to-filter-local/"
+  },"180": {
+    "doc": "How to filter (local)",
+    "title": "How to filter (local)",
+    "content": "In this video, we are going to show you how you can filter locally. | On your dashboard, scroll down to the KPI you would like to filter | Click on the gear icon and select Filter | A window will pop out - select the parameters that you want | Then click on ‘Add’ | Apply more filters and click on ‘Apply’ | Once filters have been applied, hot on ‘Go’ | Your dashboard will show you the results base on the filters applied | To remove the filters, click on the ‘delete’ button | Then hit on ‘Go’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-filter-local/",
+    "relUrl": "/docs/video%20tutorials/how-to-filter-local/"
+  },"181": {
+    "doc": "How to mark yourself ‘out of office’",
+    "title": "How to mark yourself ‘out of office’",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-mark-yourself-out-of-office/",
+    "relUrl": "/docs/video%20tutorials/how-to-mark-yourself-out-of-office/"
+  },"182": {
+    "doc": "How to mark yourself ‘out of office’",
+    "title": "How to mark yourself ‘out of office’",
+    "content": "In this video, we are going to show you how you can mark yourself ‘out of office’. | Click your profile | Under Availability, choose ‘Out of Office’ | Then hit ‘Update’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-mark-yourself-out-of-office/",
+    "relUrl": "/docs/video%20tutorials/how-to-mark-yourself-out-of-office/"
+  },"183": {
+    "doc": "How to print LP",
+    "title": "How to print LP",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-print-lp/",
+    "relUrl": "/docs/video%20tutorials/how-to-print-lp/"
+  },"184": {
+    "doc": "How to print LP",
+    "title": "How to print LP",
+    "content": "In this video, we are going to show you how to print your student’s learning plan. | On the student profile, go to the learning plan | Click the ‘export’ - 3rd button found on the top right | Another tab will open for the learning plan | And you are ready to download or print | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-print-lp/",
+    "relUrl": "/docs/video%20tutorials/how-to-print-lp/"
+  },"185": {
+    "doc": "How to reset password",
+    "title": "How to reset password",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-reset-password/",
+    "relUrl": "/docs/video%20tutorials/how-to-reset-password/"
+  },"186": {
+    "doc": "How to reset password",
+    "title": "How to reset password",
+    "content": "In this video, we are going to show you how to reset your password. | Click on ‘Forgot Password’ | Enter your email address | Click on ‘Reset Password’ | Check your email for the verification code | Copy and paste the verification code in the space provided | Enter your new password | Then hit ‘Reset Password’ | And now you will be able to log in using your new credentials | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-reset-password/",
+    "relUrl": "/docs/video%20tutorials/how-to-reset-password/"
+  },"187": {
+    "doc": "How to send a progress update to all of your students",
+    "title": "How to send a progress update to all of your students",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-send-a-progress-update-to-all-of-your-students/",
+    "relUrl": "/docs/video%20tutorials/how-to-send-a-progress-update-to-all-of-your-students/"
+  },"188": {
+    "doc": "How to send a progress update to all of your students",
+    "title": "How to send a progress update to all of your students",
+    "content": "In this video, we are going to show you how to send a progress update to all of your students. | On your Student Tracker, click all students | Click on the Action Box | Then select either Send SMS or Send Email | Tick ‘Include Parent/Guardian in SMS/Email’ - if you want parents to receive the message too | Select all the necessary information you need | Then hit ‘Send’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-send-a-progress-update-to-all-of-your-students/",
+    "relUrl": "/docs/video%20tutorials/how-to-send-a-progress-update-to-all-of-your-students/"
+  },"189": {
+    "doc": "How to send LP via email",
+    "title": "How to send LP via email",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-send-lp-via-email/",
+    "relUrl": "/docs/video%20tutorials/how-to-send-lp-via-email/"
+  },"190": {
+    "doc": "How to send LP via email",
+    "title": "How to send LP via email",
+    "content": "In this video, we are going to show you how to send the learning plan via email. | On the student profile, go to the learning plan | Click on the ‘send pdf email’ - 4th button found on the top right | A window will pop out | Fill out the needed info like email, subject, and message | And hit ‘send email’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-send-lp-via-email/",
+    "relUrl": "/docs/video%20tutorials/how-to-send-lp-via-email/"
+  },"191": {
+    "doc": "How to send sms using the communication panel",
+    "title": "How to send sms using the communication panel",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-send-sms-using-the-communication-panel/",
+    "relUrl": "/docs/video%20tutorials/how-to-send-sms-using-the-communication-panel/"
+  },"192": {
+    "doc": "How to send sms using the communication panel",
+    "title": "How to send sms using the communication panel",
+    "content": "In this video, we are going to show you how you can send SMS using the communication panel. | From your student tracker, click on the message icon | A communication panel will open which includes SMS, Chat with Student, and Conversation | Click on the ‘+’ sign beside the SMS | A window will pop out, click on ‘To Student’ | Select the student you want to message | Type in your message under the ‘Message Note’ | Then hit ‘Send’ | Click on the student and from there you will see your SMS history | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-send-sms-using-the-communication-panel/",
+    "relUrl": "/docs/video%20tutorials/how-to-send-sms-using-the-communication-panel/"
+  },"193": {
+    "doc": "How to view cohort",
+    "title": "How to view cohort",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-view-cohort/",
+    "relUrl": "/docs/video%20tutorials/how-to-view-cohort/"
+  },"194": {
+    "doc": "How to view cohort",
+    "title": "How to view cohort",
+    "content": "In this video, we are going to show you how to view your cohort group. | Click on the Filter at the top right corner | Click the ‘+’ sign | From the dropdown select, ‘My Groups’ then click ‘Add’ | Click on the ‘My Groups, and from the dropdown select the file name you just created | And hit Apply | Then click Go | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-view-cohort/",
+    "relUrl": "/docs/video%20tutorials/how-to-view-cohort/"
+  },"195": {
+    "doc": "How to view email history",
+    "title": "How to view email history",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-view-email-history/",
+    "relUrl": "/docs/video%20tutorials/how-to-view-email-history/"
+  },"196": {
+    "doc": "How to view email history",
+    "title": "How to view email history",
+    "content": "In this video, we are going to show you how to view your email history. | Click on the Admin (person icon) at the top right corner | Select View Email History | You also have the option to customize the date you wanted to see | Click on the date | Select your preferred date range | Click ‘Go’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/how-to-view-email-history/",
+    "relUrl": "/docs/video%20tutorials/how-to-view-email-history/"
+  },"197": {
+    "doc": "Get Started in Data+Design Dashboard",
+    "title": "Get Started in Data+Design Dashboard",
+    "content": "The dashboard is a web-based application that runs using the latest web browser technology. It can be used on any operating system provided that the operating system is equipped with a compatible web browser. Before you can use the dashboard, you need to request for an account from the tech administrator. You will be provided with a username, temporary password, and instructions to access the dashboard. In order to log in to the dashboard, open a compatible web browser. Browse to the URL where the Data+Design is hosted. If you are unsure of the URL where the dashboard is hosted, please contact your administrator. Enter your username and password and click log in. ",
+    "url": "http://localhost:4000/data-design-support/",
+    "relUrl": "/"
+  },"198": {
+    "doc": "Get Started in Data+Design Dashboard",
+    "title": "Dashboard basics",
+    "content": ". The dashboard provides a snapshot overview of your data. You can customize the dashboard to meet your specific needs and preferences by drilling down and slicing data with a simple mouse-driven interface. It has filtering capabilities to limit the data being displayed in the report based upon specified parameters. You can create customized groups of tiles that when selected display the specified tiles as a pre-configured grouping based upon your specific needs or preferences. The dashboard also has the capability to export and share the collected data for the reports in various formats (email, print, spreadsheet, CSV, PowerPoint, and PDF). You can also create a customized schedule for sending reports via email to specified recipient(s). ",
+    "url": "http://localhost:4000/data-design-support/#dashboard-basics",
+    "relUrl": "/#dashboard-basics"
+  },"199": {
+    "doc": "Extending Productivity",
+    "title": "Extending Productivity",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/",
+    "relUrl": "/docs/extending-productivity/"
+  },"200": {
+    "doc": "Working with Dashboard",
+    "title": "Working with Dashboard",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/",
+    "relUrl": "/docs/working-with-dashboard/"
+  },"201": {
+    "doc": "Tutoring",
+    "title": "Tutoring Videos",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/#tutoring-videos",
+    "relUrl": "/docs/tutoring/#tutoring-videos"
+  },"202": {
+    "doc": "Tutoring",
+    "title": "Tutoring",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/tutoring/",
+    "relUrl": "/docs/tutoring/"
+  },"203": {
+    "doc": "Video Tutorials",
+    "title": "Video Tutorials",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/",
+    "relUrl": "/docs/video%20tutorials/"
+  },"204": {
+    "doc": "Working with Student Tracker",
+    "title": "Student Tracker",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/#student-tracker",
+    "relUrl": "/docs/student-tracker/#student-tracker"
+  },"205": {
+    "doc": "Working with Student Tracker",
+    "title": "Working with Student Tracker",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/",
+    "relUrl": "/docs/student-tracker/"
+  },"206": {
+    "doc": "Resources",
+    "title": "Resources",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/",
+    "relUrl": "/docs/resources/"
+  },"207": {
+    "doc": "Manage Assignments & Events",
+    "title": "Manage Assignments &amp; Events",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-assignments-events/#manage-assignments--events",
+    "relUrl": "/docs/student-tracker/manage-assignments-events/#manage-assignments--events"
+  },"208": {
+    "doc": "Manage Assignments & Events",
+    "title": "Table of contents",
+    "content": ". | Manage Assignments &amp; Events . | Assign work for your students . | Create an assignment | View and update an assignment | Remove students from assignments | View (and update) assignment status from a particular subject | View (and update) assignment status from all subject | . | . | Add events . | View and edit events | . | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-assignments-events/#table-of-contents",
+    "relUrl": "/docs/student-tracker/manage-assignments-events/#table-of-contents"
+  },"209": {
+    "doc": "Manage Assignments & Events",
+    "title": "Assign work for your students",
+    "content": "Use the “Assignment List” to view a list of all assignments you’ve added for a course. The list is organized by due dates and includes the title of the assignment, the periods it was assigned to, and the status. The status lets you know if scores have been saved or published. If no scores have been saved or published the status will display No scores yet. Create an assignment . | Go to the student lists. | Click Calendar icon, then select Assignments. | Click Add Assignment and fill out the required fields (title, description, subject, due date, max score, course) and any instructions. | Click Create to save changes. | . View and update an assignment . | Go to the student lists. | Click Calendar icon, then select Assignments. | Click the Assignment Title and update the assignment and any instructions. | Click Update to save changes. | . Option A : Assign work/assignments to multiple students . | Go to the student lists. | Click Calendar icon, then select Assignments. | Navigate to the assignment, then click Assign Students. | Select students from the list (left), then click the arrow pointing right to add students. | Click the Save button to save changes. | . Option B : Assign work/assignments to students . | Go to the student lists. | Select student from the list, then go to Action Box, then click Assign Assignment. | Select assignment from the drop down list, then click Apply. | . Remove students from assignments . | Go to student lists. | Click Calendar icon, then select Assignments. | Navigate to the assignment from the list, then click Assign Students. | Select students from the list (right), then click the arrow pointing left to remove students. | Click the Save button to save changes. | . View (and update) assignment status from a particular subject . | Go to student lists. | Click the Calendar icon, then select Assignments. | Navigate to the assignment from the list, then click View Students. | Use Search and other filters to narrow down results. | Click the student name to update assignment status (pending, verified, submitted, rejected). | . View (and update) assignment status from all subject . | Go to student lists. | Click the Calendar icon, then select Assignments. | Click History. | Use Search and other filters to narrow down results. | Click the student name to update assignment status (pending, verified, submitted, rejected). | . Assignment History . Update assignment status . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-assignments-events/#assign-work-for-your-students",
+    "relUrl": "/docs/student-tracker/manage-assignments-events/#assign-work-for-your-students"
+  },"210": {
+    "doc": "Manage Assignments & Events",
+    "title": "Add events",
+    "content": ". | On the student list, select one or more students. | Go to the Action Box, then click Add Event. | Fill out the required fields (title, description, category, start and end date, start and end time, student). | Click Add to save changes. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-assignments-events/#add-events",
+    "relUrl": "/docs/student-tracker/manage-assignments-events/#add-events"
+  },"211": {
+    "doc": "Manage Assignments & Events",
+    "title": "View and edit events",
+    "content": ". | Go to the student lists, then click the Calendar icon, and then select Events. | To update events details, navigate to the list of events, use Search and other filters to narrow down results. | Click the Event Title and then update the event. | . List of Events . Calendar view of events . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-assignments-events/#view-and-edit-events",
+    "relUrl": "/docs/student-tracker/manage-assignments-events/#view-and-edit-events"
+  },"212": {
+    "doc": "Manage Assignments & Events",
+    "title": "Manage Assignments & Events",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-assignments-events/",
+    "relUrl": "/docs/student-tracker/manage-assignments-events/"
+  },"213": {
+    "doc": "Manage Notes",
+    "title": "Add and View Notes",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-notes/#add-and-view-notes",
+    "relUrl": "/docs/student-tracker/manage-notes/#add-and-view-notes"
+  },"214": {
+    "doc": "Manage Notes",
+    "title": "Table of contents",
+    "content": ". | Add and View Notes . | Add Notes | View and edit notes | . | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-notes/#table-of-contents",
+    "relUrl": "/docs/student-tracker/manage-notes/#table-of-contents"
+  },"215": {
+    "doc": "Manage Notes",
+    "title": "Add Notes",
+    "content": "How to add note to multiple students at once . | On the student list, select one or more students. | Go to the Action Box, then click Add Note. You can also add notes under the student profile. | Fill out the form and any instructions. | Click Save button to save the note. | . How to add notes to a single student . | Navigate to the student and then click the pencil icon. | Write your note. Fill out the required fields (# of minutes, note, learning period, learning category, learning venue). | Click Save. | . How to add notes from a student’s profile page . | Click the student’s Local ID to view the profile. | Click the pencil icon in the left side of the window. | Write your note. Fill out the required fields (# of minutes, note, learning period, learning category, learning venue). | Click Save. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-notes/#add-notes",
+    "relUrl": "/docs/student-tracker/manage-notes/#add-notes"
+  },"216": {
+    "doc": "Manage Notes",
+    "title": "View and edit notes",
+    "content": ". | Go to the Action Box, then click Note Lists. | Navigate the list of notes, then click Edit than corresponds to the note, update the details, and any instructions. | Click Save button to save changes. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-notes/#view-and-edit-notes",
+    "relUrl": "/docs/student-tracker/manage-notes/#view-and-edit-notes"
+  },"217": {
+    "doc": "Manage Notes",
+    "title": "Manage Notes",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-notes/",
+    "relUrl": "/docs/student-tracker/manage-notes/"
+  },"218": {
+    "doc": "Add and edit school codes and events",
+    "title": "Add and edit school codes and events",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/manage-school/",
+    "relUrl": "/docs/extending-productivity/manage-school/"
+  },"219": {
+    "doc": "Add and edit school codes and events",
+    "title": "Table of contents",
+    "content": ". | School codes and events . | Create discipline codes | Create attendance code | Create a new event | . | . ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/manage-school/#table-of-contents",
+    "relUrl": "/docs/extending-productivity/manage-school/#table-of-contents"
+  },"220": {
+    "doc": "Add and edit school codes and events",
+    "title": "School codes and events",
+    "content": "Create discipline codes . Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. | Click School setup &gt; Discipline Codes | Click the Create Discipline Code button. | Enter the required information. Address code and discipline score. | Once you’re done, click the Create button. | . Create attendance code . Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. | Click School setup &gt; Attendance Codes | Click the Create Attendance Code button. | Enter the required information. Address code, attendance type, absent, tardy and truant. | Once you’re done, click the Create button. | . Create a new event . Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console. - . | Click School setup &gt; Calendar | To create a new calendar event, click the Create Event button. | Name your new event, give it a description, choose a start and end date, and the type of the event. The Event Type is a dropdown list where you just select the appropriate type of event. | Once you’re done, click the Create button. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/manage-school/#school-codes-and-events",
+    "relUrl": "/docs/extending-productivity/manage-school/#school-codes-and-events"
+  },"221": {
+    "doc": "Manage Students",
+    "title": "Manage Students",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-students/",
+    "relUrl": "/docs/student-tracker/manage-students/"
+  },"222": {
+    "doc": "Manage Students",
+    "title": "Table of contents",
+    "content": ". | Manage Students . | View Teachers | View Students | Add and remove students | . | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-students/#table-of-contents",
+    "relUrl": "/docs/student-tracker/manage-students/#table-of-contents"
+  },"223": {
+    "doc": "Manage Students",
+    "title": "View Teachers",
+    "content": "Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console &gt; Permissions, then Teacher List. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-students/#view-teachers",
+    "relUrl": "/docs/student-tracker/manage-students/#view-teachers"
+  },"224": {
+    "doc": "Manage Students",
+    "title": "View Students",
+    "content": "Required role: Tech Admin . | From the list of teachers, click View Assign Students that corresponds to a teacher. | . |   |   | . | A | Action Box. Open new set of tools including, adding events, assigning assignments, appointments, adding and viewing of notes, sending SMS and email. | . | B | Admin. View mini dashboard and upload cohort. | . | C | Events and assignments. View list of events and assignments and perform update and delete operations to an event and assignments. | . | D | Filter. Select values in the filters to narrow the scope of reports on the table. | . | E | Local ID. Local ID to view the detailed student information. | . | F | Add Note. Add note to specific student. | . | G | Search. Search students in the database. | . | H | List of students who are under a teacher. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-students/#view-students",
+    "relUrl": "/docs/student-tracker/manage-students/#view-students"
+  },"225": {
+    "doc": "Manage Students",
+    "title": "Add and remove students",
+    "content": "Add students to the group: . | Select one or more students., then click blue arrow pointing right. | Click Save button to save changes. | . Remove students from the group: . | Select one or more students., then click blue arrow pointing left. | Click Save button to save changes. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/manage-students/#add-and-remove-students",
+    "relUrl": "/docs/student-tracker/manage-students/#add-and-remove-students"
+  },"226": {
+    "doc": "Add and edit users",
+    "title": "Add and edit users",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/manage-users/",
+    "relUrl": "/docs/extending-productivity/manage-users/"
+  },"227": {
+    "doc": "Add and edit users",
+    "title": "Table of contents",
+    "content": ". | Users . | Add a user | Add multiple users | Edit multiple users | Delete multiple users | Delete a single user | View user activity | Reset a user’s password | . | . ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/manage-users/#table-of-contents",
+    "relUrl": "/docs/extending-productivity/manage-users/#table-of-contents"
+  },"228": {
+    "doc": "Add and edit users",
+    "title": "Users",
+    "content": "- . Add a user . Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. | Click Permissions &gt; User. | Click the Create User button. - . | Enter the required information. | The user’s name, email and role. | The email address must be valid. | Select the user roles. User roles determine which sections a user has access to and which tasks they can perform. | . | Click Create. | . The new user receives an email that includes a link to the web application, username and password. Add multiple users . Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. | Click the Bulk Create User button. | Click Select File, and upload the CSV. - . | Map the CSV fields. Click on the Disclosure drop-down arrow. | In the ‘CSV Header Row’ column, find the field which contains your users’ first names — select ‘First Name’ from the drop-down list in the ‘Mapping’ column. | In the ‘CSV Header Row’ column, find the field which contains your users’ last names — select ‘Last Name’ from the drop-down list in the ‘Mapping’ column. | In the ‘CSV Header Row’ column, find the field which contains your users’ role — select ‘Role’ from the drop-down list in the ‘Mapping’ column. | In the ‘CSV Header Row’ column, find the field which contains your users’ email addresses — select ‘Email Address’ from the drop-down list in the ‘Mapping’ column. | In the ‘CSV Header Row’ column, find the field which contains the status — select ‘Status’ from the drop-down list in the ‘Mapping’ column. | In the ‘CSV Header Row’ column, find the field which contains your users’ phone — select ‘Phone’ from the drop-down list in the ‘Mapping’ column. | . | Once you’re done, click the Create button. | . Edit multiple users . Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. | Click Permissions &gt; User. | To select user(s), check the box to the left of the username. | After selecting the user(s), click the Bulk Edit button. - . | Update the user’s information. | Once you’re done, click the Update All button. | . Delete multiple users . Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. | Click Permissions &gt; User. | Select user(s) to edit/update from the list of users. | After selecting the user(s), click the Bulk Edit button. | Click the Delete All button. | . Delete a single user . Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. | Click Permissions &gt; User. | Find the account that you want to delete. You can use Search and select the user you want to delete. | Hove over the user you want to delete and click the Trash bin button located at the right most of the window, then Confirm. | . View user activity . Required role: Tech Admin . The Dashboard keeps track of a user’s activities. It logs the dashboard visited and logged in time. In the left pane of the Dashboard window, click Admin Console. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. | Click Permissions &gt; User. | In the Users list, find the user. | Under the Action column heading, click User Activity. It will take you to a page where you can view the user activity. | . Reset a user’s password . Required role: Tech Admin . In the left pane of the Dashboard window, click Admin Console. If you do not see Admin Console, you may not have the right admin permissions; please contact your tech admin. | In the Users list, find the user. | Hove over the user you want to reset the password for and click Reset Password. The user will get an email notification containing the temporary password. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/manage-users/#users",
+    "relUrl": "/docs/extending-productivity/manage-users/#users"
+  },"229": {
+    "doc": "Mark yourself ‘out of office’",
+    "title": "Mark yourself ‘out of office’",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/mark-yourself-out-of-office/",
+    "relUrl": "/docs/student-tracker/mark-yourself-out-of-office/"
+  },"230": {
+    "doc": "Mark yourself ‘out of office’",
+    "title": "Mark yourself ‘out of office’",
+    "content": "In this video, we are going to show you how you can mark yourself ‘out of office’. | Click your profile | Under Availability, choose ‘Out of Office’ | Then hit ‘Update’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/mark-yourself-out-of-office/",
+    "relUrl": "/docs/student-tracker/mark-yourself-out-of-office/"
+  },"231": {
+    "doc": "Organize",
+    "title": "Organize Dashboard",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/organize/#organize-dashboard",
+    "relUrl": "/docs/working-with-dashboard/organize/#organize-dashboard"
+  },"232": {
+    "doc": "Organize",
+    "title": "Table of contents",
+    "content": ". | Add to favorites | Rearrange sections | Move/copy indicator | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/organize/#table-of-contents",
+    "relUrl": "/docs/working-with-dashboard/organize/#table-of-contents"
+  },"233": {
+    "doc": "Organize",
+    "title": "Add to favorites",
+    "content": "The Add to Favorites allows you to customize your dashboard by selecting indicators that you often use for easy access. The selected indicator(s) will be available at the dashboard selector in the main page under Favorite Dashboard. | Click the Gear button of any indicator, then choose Add to Favorites. | . - . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/organize/#add-to-favorites",
+    "relUrl": "/docs/working-with-dashboard/organize/#add-to-favorites"
+  },"234": {
+    "doc": "Organize",
+    "title": "Rearrange sections",
+    "content": ". | Navigate the dashboard and click the Gear button located in the main page. | Drag the sections to reorder, then click Update. - ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/organize/#rearrange-sections",
+    "relUrl": "/docs/working-with-dashboard/organize/#rearrange-sections"
+  },"235": {
+    "doc": "Organize",
+    "title": "Move/copy indicator",
+    "content": "| Navigate the indicator that you want to copy or move. | Click the Gear, then choose Move/Copy. - | Click the Disclosure Drop-down Arrow, then select the dashboard and section. | Once you’re done, choose either Copy or Move. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/organize/#movecopy-indicator",
+    "relUrl": "/docs/working-with-dashboard/organize/#movecopy-indicator"
+  },"236": {
+    "doc": "Organize",
+    "title": "Organize",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/organize/",
+    "relUrl": "/docs/working-with-dashboard/organize/"
+  },"237": {
+    "doc": "Print LP",
+    "title": "Print LP",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/print-lp/",
+    "relUrl": "/docs/student-tracker/print-lp/"
+  },"238": {
+    "doc": "Print LP",
+    "title": "Print LP",
+    "content": "In this video, we are going to show you how to print your student’s learning plan. | On the student profile, go to the learning plan | Click the ‘export’ - 3rd button found on the top right | Another tab will open for the learning plan | And you are ready to download or print | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/print-lp/",
+    "relUrl": "/docs/student-tracker/print-lp/"
+  },"239": {
+    "doc": "Report an issue (KPI)",
+    "title": "Report an issue (KPI)",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/report-issue/",
+    "relUrl": "/docs/video%20tutorials/report-issue/"
+  },"240": {
+    "doc": "Report an issue (KPI)",
+    "title": "Report an issue (KPI)",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/report-issue/",
+    "relUrl": "/docs/video%20tutorials/report-issue/"
+  },"241": {
+    "doc": "Request a new KPI or raw data report",
+    "title": "Request a new KPI or raw data report",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/request-kpi/",
+    "relUrl": "/docs/video%20tutorials/request-kpi/"
+  },"242": {
+    "doc": "Request a new KPI or raw data report",
+    "title": "Request a new KPI or raw data report",
+    "content": "The Get Help in dashboard provides fast, free support for the dashboard application. It is designed to help with issues related to the dashboard and will direct the users for contacting support. ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/request-kpi/",
+    "relUrl": "/docs/video%20tutorials/request-kpi/"
+  },"243": {
+    "doc": "Reset password",
+    "title": "Reset password",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/reset-password/",
+    "relUrl": "/docs/student-tracker/reset-password/"
+  },"244": {
+    "doc": "Reset password",
+    "title": "Reset password",
+    "content": "In this video, we are going to show you how to reset your password. | Click on ‘Forgot Password’ | Enter your email address | Click on ‘Reset Password’ | Check your email for the verification code | Copy and paste the verification code in the space provided | Enter your new password | Then hit ‘Reset Password’ | And now you will be able to log in using your new credentials | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/reset-password/",
+    "relUrl": "/docs/student-tracker/reset-password/"
+  },"245": {
+    "doc": "Schedule Report",
+    "title": "Schedule Report",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/schedule-as-report/",
+    "relUrl": "/docs/working-with-dashboard/schedule-as-report/"
+  },"246": {
+    "doc": "Schedule Report",
+    "title": "Table of contents",
+    "content": ". | Schedule Dashboard as a Report | Schedule Indicator as a Report | Edit Scheduled Reports | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/schedule-as-report/#table-of-contents",
+    "relUrl": "/docs/working-with-dashboard/schedule-as-report/#table-of-contents"
+  },"247": {
+    "doc": "Schedule Report",
+    "title": "Schedule Dashboard as a Report",
+    "content": ". | Click the Gear of the dashboard, then choose Schedule as a Report. | Enter the report details: . | Subject - Enter the subject line for the email notification. | Repeats - Select the frequency that you want the report to be sent (Daily, Weekly, or Monthly), date (start and end), the time (hh:mm), time of day (AM or PM). | Recipient - The email address(es) that are to receive the report. | . | Click Schedule. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/schedule-as-report/#schedule-dashboard-as-a-report",
+    "relUrl": "/docs/working-with-dashboard/schedule-as-report/#schedule-dashboard-as-a-report"
+  },"248": {
+    "doc": "Schedule Report",
+    "title": "Schedule Indicator as a Report",
+    "content": ". | Navigate the dashboard and drill down to the indicator. | Click Schedule As Report. | Enter the report details: . | Subject - Enter the subject line for the email notification. | Repeats - Select the frequency that you want the report to be sent (Daily, Weekly, or Monthly), date (start and end), the time (hh:mm), time of day (AM or PM). | Recipient - The email address(es) that are to receive the report. | . | Click Schedule. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/schedule-as-report/#schedule-indicator-as-a-report",
+    "relUrl": "/docs/working-with-dashboard/schedule-as-report/#schedule-indicator-as-a-report"
+  },"249": {
+    "doc": "Schedule Report",
+    "title": "Edit Scheduled Reports",
+    "content": "To cancel, edit, or delete scheduled reports, follow the steps below: . | Click the Gear of the dashboard, then choose Edit Scheduled Reports. | Find the report that you want and click the three dots (ellipsis). | Update the information and then click Schedule. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/schedule-as-report/#edit-scheduled-reports",
+    "relUrl": "/docs/working-with-dashboard/schedule-as-report/#edit-scheduled-reports"
+  },"250": {
+    "doc": "Schedule a report",
+    "title": "Schedule a report",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/schedule-report/",
+    "relUrl": "/docs/video%20tutorials/schedule-report/"
+  },"251": {
+    "doc": "Schedule a report",
+    "title": "Schedule a report",
+    "content": "In this video, you’ll learn how to schedule reports to run at convenient or specific times, such as after working hours. ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/schedule-report/",
+    "relUrl": "/docs/video%20tutorials/schedule-report/"
+  },"252": {
+    "doc": "School setup",
+    "title": "School setup",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/school-setup/",
+    "relUrl": "/docs/video%20tutorials/school-setup/"
+  },"253": {
+    "doc": "School setup",
+    "title": "School setup",
+    "content": "Learn about the setup options you have for managing the school codes and calendar events in the system . ",
+    "url": "http://localhost:4000/data-design-support/docs/video%20tutorials/school-setup/",
+    "relUrl": "/docs/video%20tutorials/school-setup/"
+  },"254": {
+    "doc": "Send a progress update to all of your students",
+    "title": "Send a progress update to all of your students",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-a-progress-update-to-all-of-your-students/",
+    "relUrl": "/docs/student-tracker/send-a-progress-update-to-all-of-your-students/"
+  },"255": {
+    "doc": "Send a progress update to all of your students",
+    "title": "Send a progress update to all of your students",
+    "content": "In this video, we are going to show you how to send a progress update to all of your students. | On your Student Tracker, click all students | Click on the Action Box | Then select either Send SMS or Send Email | Tick ‘Include Parent/Guardian in SMS/Email’ - if you want parents to receive the message too | Select all the necessary information you need | Then hit ‘Send’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-a-progress-update-to-all-of-your-students/",
+    "relUrl": "/docs/student-tracker/send-a-progress-update-to-all-of-your-students/"
+  },"256": {
+    "doc": "Send LP via email",
+    "title": "Send LP via email",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-lp-via-email/",
+    "relUrl": "/docs/student-tracker/send-lp-via-email/"
+  },"257": {
+    "doc": "Send LP via email",
+    "title": "Send LP via email",
+    "content": "In this video, we are going to show you how to send the learning plan via email. | On the student profile, go to the learning plan | Click on the ‘send pdf email’ - 4th button found on the top right | A window will pop out | Fill out the needed info like email, subject, and message | And hit ‘send email’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-lp-via-email/",
+    "relUrl": "/docs/student-tracker/send-lp-via-email/"
+  },"258": {
+    "doc": "Send Message",
+    "title": "Table of contents",
+    "content": ". | Send Message . | Write an email | Send a text message | . | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-message/#table-of-contents",
+    "relUrl": "/docs/student-tracker/send-message/#table-of-contents"
+  },"259": {
+    "doc": "Send Message",
+    "title": "Send Message",
+    "content": "Email and text message can be sent via Action Box and the student profile page. Email and text message activities are captured and reflected on Contact Notes and Activity tab in the student profile page. Action Box . Student Profile . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-message/#send-message",
+    "relUrl": "/docs/student-tracker/send-message/#send-message"
+  },"260": {
+    "doc": "Send Message",
+    "title": "Write an email",
+    "content": "Option A . | On the list of students, select one or more students. | Go to Action Box, then click Send Mail. | Write your message in the Editor. Use Quick Keys. | If you choose to send it as confidential, click Is this Email Confidential? in the bottom right of the window. | At the bottom of the page, click Send. | . Option B . | On the list of students, click the student Local ID to view the profile. | Then click the Send Mail icon in the right side of the window. | Write your message in the Editor. Use Quick Keys. | If you choose to send it as confidential, click Is this Email Confidential? in the bottom right of the window. | At the bottom of the page, click Send. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-message/#write-an-email",
+    "relUrl": "/docs/student-tracker/send-message/#write-an-email"
+  },"261": {
+    "doc": "Send Message",
+    "title": "Send a text message",
+    "content": "Option A . | On the list of students, select one or more students. | Go to the Action Box, click Send Mail. | Write your message in the Message Note. Use Quick Keys. | If you choose to send it as confidential, click Is this SMS Confidential? in the bottom right of the window. | At the bottom of the page, click Send. | . Option B . | On the list of students, select one student. | Click the student Local ID to view the profile, then click the Send Mail icon in the right side of the window. | Write your message in the Message Note. Use Quick Keys. | If you choose to send it as confidential, click Is this SMS Confidential? in the bottom right of the window. | At the bottom of the page, click Send. | . Quick Keys are a bunch of shortcuts for turning the text and phrases you repeatedly type into snippets that you can insert in the message. It’s the fastest way to save a ton of time typing and communicate smarter. ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-message/#send-a-text-message",
+    "relUrl": "/docs/student-tracker/send-message/#send-a-text-message"
+  },"262": {
+    "doc": "Send Message",
+    "title": "Send Message",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-message/",
+    "relUrl": "/docs/student-tracker/send-message/"
+  },"263": {
+    "doc": "Send sms using the communication panel",
+    "title": "Send sms using the communication panel",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-sms-using-the-communication-panel/",
+    "relUrl": "/docs/student-tracker/send-sms-using-the-communication-panel/"
+  },"264": {
+    "doc": "Send sms using the communication panel",
+    "title": "Send sms using the communication panel",
+    "content": "In this video, we are going to show you how you can send SMS using the communication panel. | From your student tracker, click on the message icon | A communication panel will open which includes SMS, Chat with Student, and Conversation | Click on the ‘+’ sign beside the SMS | A window will pop out, click on ‘To Student’ | Select the student you want to message | Type in your message under the ‘Message Note’ | Then hit ‘Send’ | Click on the student and from there you will see your SMS history | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/send-sms-using-the-communication-panel/",
+    "relUrl": "/docs/student-tracker/send-sms-using-the-communication-panel/"
+  },"265": {
+    "doc": "Share and download",
+    "title": "Share and download",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/share-download/",
+    "relUrl": "/docs/working-with-dashboard/share-download/"
+  },"266": {
+    "doc": "Share and download",
+    "title": "Export and share dashboard",
+    "content": ". | In your dashboard, click on the Share Arrow button on the main page, then click a method for exporting: CSV, Microsoft PowerPoint, PDF, Microsoft Excel, Print, or share as email. | If you choose share dashboard as email, enter the required information: email, subject, message. | Once you are done, click Send Email. | . Export/Send dialog box . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/share-download/#export-and-share-dashboard",
+    "relUrl": "/docs/working-with-dashboard/share-download/#export-and-share-dashboard"
+  },"267": {
+    "doc": "Share and download",
+    "title": "Share and export indicator",
+    "content": ". | Navigate the indicator and click the Gear button, then choose Export/Send. | Click a method for exporting: CSV, Microsoft PowerPoint, PDF, Microsoft Excel, Print, or share as email. | If you choose share dashboard as email, enter the required information: email, subject, message. | Once you are done, click Send Email. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/share-download/#share-and-export-indicator",
+    "relUrl": "/docs/working-with-dashboard/share-download/#share-and-export-indicator"
+  },"268": {
+    "doc": "Share and download",
+    "title": "Download Report as PDF",
+    "content": ". | Navigate the left pane of the dashboard, then click Reports. | Click the Share Arrow in the right side of the dashboard. | Select Download as PDF. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/share-download/#download-report-as-pdf",
+    "relUrl": "/docs/working-with-dashboard/share-download/#download-report-as-pdf"
+  },"269": {
+    "doc": "Student Profile",
+    "title": "Table of contents",
+    "content": ". | Student Profile . | Student Profile | Activity | Contact Notes | Timeline Credits | Learning Plan | Certificate of Completion | College Tracker | . | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/#table-of-contents",
+    "relUrl": "/docs/student-tracker/student-profile/#table-of-contents"
+  },"270": {
+    "doc": "Student Profile",
+    "title": "Student Profile",
+    "content": "The student profile shows an overview of course performance and student information. To open a student profile, select a student name from the Student list page. There are seven tabs that show you student information: Student Profile, Activity, Contact Notes, Timeline Credits, Learning Plan, College Tracker, Assignments. You can directly email and send SMS (text message) the student from the mail and SMS icon in the right. ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/#student-profile",
+    "relUrl": "/docs/student-tracker/student-profile/#student-profile"
+  },"271": {
+    "doc": "Student Profile",
+    "title": "Student Profile",
+    "content": "The Student Profile tab shows student name, student’s and parent’s contact number, grade, email add, birth date, teacher, tutor, needs, subgroup, no. of contact days, cohort senior, A-G, CTE, dual enrollment, courses enrolled, WIOA. ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/#student-profile-1",
+    "relUrl": "/docs/student-tracker/student-profile/#student-profile-1"
+  },"272": {
+    "doc": "Student Profile",
+    "title": "Activity",
+    "content": "The Activity tab shows how a student allocate time for the day/week. ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/#activity",
+    "relUrl": "/docs/student-tracker/student-profile/#activity"
+  },"273": {
+    "doc": "Student Profile",
+    "title": "Contact Notes",
+    "content": "The Contact Notes tab shows the notes that have been added. ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/#contact-notes",
+    "relUrl": "/docs/student-tracker/student-profile/#contact-notes"
+  },"274": {
+    "doc": "Student Profile",
+    "title": "Timeline Credits",
+    "content": "The Timeline Credits tab shows credits earned by learning period and school year. ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/#timeline-credits",
+    "relUrl": "/docs/student-tracker/student-profile/#timeline-credits"
+  },"275": {
+    "doc": "Student Profile",
+    "title": "Learning Plan",
+    "content": "The Learning Plan tab shows the transcripts and the weekly progress. ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/#learning-plan",
+    "relUrl": "/docs/student-tracker/student-profile/#learning-plan"
+  },"276": {
+    "doc": "Student Profile",
+    "title": "Certificate of Completion",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/#certificate-of-completion",
+    "relUrl": "/docs/student-tracker/student-profile/#certificate-of-completion"
+  },"277": {
+    "doc": "Student Profile",
+    "title": "College Tracker",
+    "content": "The College Tracker tab shows ten item checklists: . | SAT/ACT | Career Assessment | Registered to vote | FAFSA/DREAM ACT complete | Applied to a college/university | Scholarships | Employment | Military | CAL grant | Trade school | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/#college-tracker",
+    "relUrl": "/docs/student-tracker/student-profile/#college-tracker"
+  },"278": {
+    "doc": "Student Profile",
+    "title": "Student Profile",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/student-profile/",
+    "relUrl": "/docs/student-tracker/student-profile/"
+  },"279": {
+    "doc": "Support for Dashboard",
+    "title": "Getting Support",
+    "content": "There are a number of support options to help you with your dashboard. In this section, you’ll discover where to go for support on common issues, how to contact the Data+Design Team for questions and other resources. If you want to report an issue, ask a question, request a new KPI or report, you can let the Data+Design know. Report an issue . | Click the Gear button of an Indicator, then choose Report an Issue. | Fill in the Issue text field with your problem statement. | If you have any data to be included in the report, you can upload it. Click on the Select File button and navigate the file and upload. | Once you’re done, click the Report Issue button. | . Ask a question . | Click the question mark button located at the bottom right side of the web application, then choose Ask a Question to your Tech Admin or Report a Problem. | Fill in the required fields and follow the instructions. | Once you’re done, click Send button. | . Let us know why you are contacting us or what compelled you to ask a question. Be as descriptive as you can and send us the info on whether you see an error message, a description of what you are seeing and the steps you took just before the issue occurred. To help our team solve issues faster, screenshot the issue. Help us, help you by sending over a screenshot when reporting an issue. You can attach multiple files provided that it is compressed using zip or rar program. Request a new KPI or raw data report. | Click the question mark button located at the bottom right side of the web application, then choose Request a New KPI or Request Raw Data Report. | Fill in the required fields and follow the instructions. | Once you’re done, click Send button. | . The more information you give us the easier it will be for us to complete your request. Fill out as much information as you can, as any information will be helpful to speed up the request. ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/support-for-dashboard/#getting-support",
+    "relUrl": "/docs/resources/support-for-dashboard/#getting-support"
+  },"280": {
+    "doc": "Support for Dashboard",
+    "title": "Support for Dashboard",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/resources/support-for-dashboard/",
+    "relUrl": "/docs/resources/support-for-dashboard/"
+  },"281": {
+    "doc": "Upload Cohort",
+    "title": "Table of contents",
+    "content": ". | Upload Cohort | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/upload-cohort/#table-of-contents",
+    "relUrl": "/docs/student-tracker/upload-cohort/#table-of-contents"
+  },"282": {
+    "doc": "Upload Cohort",
+    "title": "Upload Cohort",
+    "content": ". | Create cohort file for uploading (csv or excel). | Navigate to the dashboard and click Upload Cohort located just above the sections. A new user interface will appear to help you upload cohort. | . | Under Details section, upload the .csv or excel file. | Once you’re done, click Next. | Under Student Details and Dataset section, fill in the required fields. | Once you’re done, click Submit. | If it was successful, a message should display informing the file was uploaded. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/upload-cohort/#upload-cohort",
+    "relUrl": "/docs/student-tracker/upload-cohort/#upload-cohort"
+  },"283": {
+    "doc": "Upload Cohort",
+    "title": "Upload Cohort",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/upload-cohort/",
+    "relUrl": "/docs/student-tracker/upload-cohort/"
+  },"284": {
+    "doc": "View cohort",
+    "title": "View cohort",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/view-cohort/",
+    "relUrl": "/docs/student-tracker/view-cohort/"
+  },"285": {
+    "doc": "View cohort",
+    "title": "View cohort",
+    "content": "In this video, we are going to show you how to view your cohort group. | Click on the Filter at the top right corner | Click the ‘+’ sign | From the dropdown select, ‘My Groups’ then click ‘Add’ | Click on the ‘My Groups, and from the dropdown select the file name you just created | And hit Apply | Then click Go | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/view-cohort/",
+    "relUrl": "/docs/student-tracker/view-cohort/"
+  },"286": {
+    "doc": "View email history",
+    "title": "View email history",
+    "content": ". ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/view-email-history/",
+    "relUrl": "/docs/student-tracker/view-email-history/"
+  },"287": {
+    "doc": "View email history",
+    "title": "View email history",
+    "content": "In this video, we are going to show you how to view your email history. | Click on the Admin (person icon) at the top right corner | Select View Email History | You also have the option to customize the date you wanted to see | Click on the date | Select your preferred date range | Click ‘Go’ | . ",
+    "url": "http://localhost:4000/data-design-support/docs/student-tracker/view-email-history/",
+    "relUrl": "/docs/student-tracker/view-email-history/"
+  },"288": {
+    "doc": "Create, edit and delete",
+    "title": "Working with Dashboard",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/working-with-dashboard/#working-with-dashboard",
+    "relUrl": "/docs/working-with-dashboard/working-with-dashboard/#working-with-dashboard"
+  },"289": {
+    "doc": "Create, edit and delete",
+    "title": "Table of contents",
+    "content": ". | Dashboard | Indicator | Chart | Card | Section | . The Data+Design web application allows you to create, edit and delete dashboard, sections and indicators. To do so, you must be signed in with an administrator account. ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/working-with-dashboard/#table-of-contents",
+    "relUrl": "/docs/working-with-dashboard/working-with-dashboard/#table-of-contents"
+  },"290": {
+    "doc": "Create, edit and delete",
+    "title": "Dashboard",
+    "content": "Create a dashboard . | To create a new empty dashboard from scratch, click the Gear button on the main page, then choose Create Dashboard. - | Enter the new dashboard name. You can make it into a default dashboard by clicking the Default toggle switch. | Once you’re done, click the Create button. | . Edit a dashboard . | To make changes on a dashboard, open the dashboard first using Dashboard Selector located in the main page. | Click the Gear from the dashboard, then choose Edit Dashboard. - | Change the name of the dashboard in the name field and then click Create. | . Delete a dashboard Warning . Deleting a dashboard will also remove any sections, indicators and alerts you have configured on that dashboard. To delete a dashboard you are currently viewing, follow these steps: * Click the Gear from the dashboard, then click Delete Dashboard, and then click Confirm to proceed. - . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/working-with-dashboard/#dashboard",
+    "relUrl": "/docs/working-with-dashboard/working-with-dashboard/#dashboard"
+  },"291": {
+    "doc": "Create, edit and delete",
+    "title": "Indicator",
+    "content": "Add existing indicator Add existing indicator to a section. - . | Navigate the dashboard, then click the plus (+) of the section, choose Existing. | Click the Disclosure button, then choose the indicator. | Once you’re done, click Create. | . - . Add a dataset (indicator) to a dashboard You can upload external data in a .csv or excel format through the user interface. | Navigate the section where you want to upload the indicator and click plus (+). - | Click Upload, a user interface will appear to help you upload the dataset. - | Under Details section, import the .csv or excel, then click Next. | Under Select Columns section, select the columns that you want to be included in the indicator, then click Next. | Preview the dataset under Preview section, then click Next. | Select the update mode under Update Mode section, then click Next. | Under Name and Describe Your Dataset section, give the indicator a name and choose the appropriate chart. | Once you’re done, click the Update. | . Rename indicator . | Navigate the dashboard and click the Gear of the indicator, choose Rename. - | In the Caption field, type the new name for the indicator. You may also want to put some information in the Info text field. | Click Update to apply changes. | . Upload Cohort . | Create cohort file for uploading (csv or excel). | Navigate to the dashboard and click Upload Cohort located just above the sections. A new user interface will appear to help you upload cohort. | Under Details section, upload the .csv or excel file. | Once you’re done, click Next. | Under Student Details and Dataset section, fill in the required fields. | Once you’re done, click Submit. | . If it was successful, a message should display informing the file was uploaded. ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/working-with-dashboard/#indicator",
+    "relUrl": "/docs/working-with-dashboard/working-with-dashboard/#indicator"
+  },"292": {
+    "doc": "Create, edit and delete",
+    "title": "Chart",
+    "content": "Change chart color Maybe your indicator needs a little something else to make it more impactful. You can change the color of your chart. | Choose the chart that you want to change. Click the Gear button, then choose Change Color. - | Click on the color that you want to change and pick the color scheme you want. | Once you’re done, click the Update button. | . Resize all charts You can resize charts in a dashboard all at once in just one click. | Navigate the dashboard and click the Gear button located just above the sections, then choose the squares to resize the charts in the dashboard. | . - . Resize a single chart . | Navigate the Card and click the Gear button, then choose the square to resize the chart. - | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/working-with-dashboard/#chart",
+    "relUrl": "/docs/working-with-dashboard/working-with-dashboard/#chart"
+  },"293": {
+    "doc": "Create, edit and delete",
+    "title": "Card",
+    "content": "Delete Card . | Navigate the Card and click the Gear button, then click Delete Card. | . Remove Card . | Click on the indicator’s Gear button and choose Remove, then click Confirm to remove card from the section. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/working-with-dashboard/#card",
+    "relUrl": "/docs/working-with-dashboard/working-with-dashboard/#card"
+  },"294": {
+    "doc": "Create, edit and delete",
+    "title": "Section",
+    "content": "Create a section . | Navigate the dashboard and click the Gear button located just above the sections. - | Click Manage Sections, then choose Add. | Enter the new section name. | Once you’re done, click Create. | . Edit section name . | Navigate the section and click the Pencil button. | . - . | Give the section a new name. | Once you’re done, click Update. | . Delete a section . | Navigate the section and click the Trash bin button, then click Confirm to delete section. | . - . ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/working-with-dashboard/#section",
+    "relUrl": "/docs/working-with-dashboard/working-with-dashboard/#section"
+  },"295": {
+    "doc": "Create, edit and delete",
+    "title": "Create, edit and delete",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/working-with-dashboard/working-with-dashboard/",
+    "relUrl": "/docs/working-with-dashboard/working-with-dashboard/"
+  },"296": {
+    "doc": "Working with Data",
+    "title": "Working with Data",
+    "content": " ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/working-with-data/",
+    "relUrl": "/docs/extending-productivity/working-with-data/"
+  },"297": {
+    "doc": "Working with Data",
+    "title": "Student drill down",
+    "content": "Navigate the dashboard and select an indicator. Click on the indicator’s name and you will be taken to another page with a new set of user interface. The following are the controls in the user interface: . | Toggle between a chart and table in dashboard Visual table shows you the data underlying a chart. To toggle between two different visuals from chart view to data table and vice versa, click the Chart-Table. | Percentage selector Percentages allow for a quick and accurate understanding of how much data sums have changed across a dimensional category. To toggle between the display between numbered data and percentage, toggle the Percentage Value Selector. | Change chart type The change chart type graphical control lets you select such options as whether you want your information displayed as pie chart, column, or as a bar chart. Click the Chart button and select the desired chart to be used in the current chart, then click Update Chart button. Any changes made to chart type will reflect in the main page of the dashboard. | Cohort vs Non-cohort You can compare multiple measures between cohort students with non-cohort students. Click the Gear button and choose Cohort vs Non-cohort, then click Groups field and select available groups in the dashboard. Once you’re done, click Submit. The chart will be updated based on the parameter. | Time Comparison You can chart two or more data series on the same chart so that the trends from those series can be visually compared. You can create a chart that presents a side-by-side time comparison of three time periods. | Click the Gear button and choose Time Comparison, then fill in the required information. Once you’re done, click the Submit button. | . If you want to revert the changes, click the Gear button and then choose Reset. | . To drill down into the next level of detail, double click on a slice or column. You will be taken to another page with new user interface. With drill-down you can easily see the data that made the chart in a tabular format. The following are the controls that can be used in exploring data points and view row-level data in the grid. | Filter Columns. Click on the pull-down arrow for the column you want to filter. A pop-up box appears. Check the boxes next to the data you want to filter. The data will be filtered, hiding any content that does not match the criteria. When data is filtered, only rows that meet the criteria will display and other rows will be hidden. You can analyze your data better using filter columns. | Sorting arrows. First, choose the column that you would like sorted. Click on the arrows over the column you wish to sort. The two small arrows is an indication that this column is available for sorting. When the arrow is clicked, the rows in the table are ordered ascending by the specific column values. If the same label is clicked again, the order is reversed. | Send/export. The arrow allows you to export or send the current data in the table in CSV or Excel format. | Schedule as Report. You can set up a report to run itself daily, weekly or monthly and send the results automatically to the people who need to see them, so that you don’t have to remember to log in and do it yourself. | . ",
+    "url": "http://localhost:4000/data-design-support/docs/extending-productivity/working-with-data/#student-drill-down",
+    "relUrl": "/docs/extending-productivity/working-with-data/#student-drill-down"
+  }
+}
